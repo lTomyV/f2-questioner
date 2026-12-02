@@ -42,7 +42,7 @@ function App() {
           <div>
             <p className="mb-2 text-xs font-bold uppercase tracking-[0.19em] text-blue-600">Banco alineado al examen</p>
             <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
-              Practicá Física I por unidad y tema.
+              Practicá Física II por unidad y tema.
             </h1>
             <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
               Elegí unidades, temas y dificultad. Tu progreso, historial y errores se guardan en este dispositivo.
@@ -127,7 +127,7 @@ function App() {
         </div>
 
         <footer className="mt-6 flex flex-col items-center justify-between gap-2 pb-3 text-center text-[11px] text-slate-400 sm:flex-row sm:text-left">
-          <span>Física I · Práctica alineada al programa de examen</span>
+          <span>Física II · Práctica alineada al programa de examen</span>
           <span>El progreso se almacena localmente; no se envían respuestas a ningún servidor.</span>
         </footer>
       </div>

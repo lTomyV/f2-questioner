@@ -8,7 +8,7 @@ export function Header({ onReset }) {
           <Icon name="atom" className="h-7 w-7" />
         </div>
         <div>
-          <p className="text-sm font-bold tracking-tight text-slate-900">Física I</p>
+          <p className="text-sm font-bold tracking-tight text-slate-900">Física II</p>
           <p className="text-xs text-slate-500">Práctica por programa de examen · Serway & Jewett</p>
         </div>
       </div>
