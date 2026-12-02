@@ -132,6 +132,22 @@ export function useQuizEngine() {
     setConfig({ ...config, topicIds: allowedTopics })
   }, [config, setConfig])
 
+  const clearTopics = useCallback(() => {
+    setConfig({ ...config, topicIds: [] })
+  }, [config, setConfig])
+
+  const selectOnlyUnit = useCallback((unitId) => {
+    const unit = EXAM_BLOCKS.find((u) => u.id === unitId)
+    if (!unit) return
+    setConfig({ ...config, unitIds: [unitId], topicIds: unit.topics.map((t) => t.id) })
+  }, [config, setConfig])
+
+  const selectOnlyTopic = useCallback((topicId) => {
+    const unit = EXAM_BLOCKS.find((u) => u.topics.some((t) => t.id === topicId))
+    if (!unit) return
+    setConfig({ ...config, unitIds: [unit.id], topicIds: [topicId] })
+  }, [config, setConfig])
+
   const setDifficulty = useCallback((difficulty) => setConfig({ ...config, difficulty }), [config, setConfig])
 
   const selectOption = useCallback((optionId) => {
@@ -203,8 +219,11 @@ export function useQuizEngine() {
       setMode,
       toggleUnit,
       selectAllUnits,
+      selectOnlyUnit,
       toggleTopic,
       selectAllTopics,
+      selectOnlyTopic,
+      clearTopics,
       setDifficulty,
       selectOption,
       verify,
