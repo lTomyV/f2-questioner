@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useQuizEngine } from './hooks/useQuizEngine.js'
 import { Header } from './components/Header.jsx'
 import { StorageBanner } from './components/StorageBanner.jsx'
@@ -15,6 +15,15 @@ import { Icon } from './components/Icon.jsx'
 function App() {
   const [showReset, setShowReset] = useState(false)
   const [showConfig, setShowConfig] = useState(false)
+
+  useEffect(() => {
+    if (!showConfig) return undefined
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') setShowConfig(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [showConfig])
   const {
     config,
     session,
@@ -56,45 +65,27 @@ function App() {
           </div>
         </section>
 
-        <div className="mb-6">
-          <button
-            type="button"
-            onClick={() => setShowConfig((v) => !v)}
-            className="focus-ring flex w-full items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-white/80 px-4 py-3 text-left shadow-sm shadow-slate-200/40 transition hover:bg-white sm:px-5"
-            aria-expanded={showConfig}
-            aria-controls="practice-config"
-          >
+        <div className="mb-6 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-white/80 px-4 py-3 shadow-sm shadow-slate-200/40 sm:px-5">
             <div className="min-w-0">
-              <div className="flex items-center gap-2">
-                <Icon name="filter" className="h-4 w-4 text-blue-600" />
-                <span className="text-sm font-bold text-slate-900">Configuración de práctica</span>
-              </div>
+              <p className="text-sm font-bold text-slate-900">Práctica actual</p>
               <p className="mt-1 truncate text-xs text-slate-500">
                 {labelMode(config.mode)} · {labelDifficulty(config.difficulty)} · {config.topicIds.length} tema{config.topicIds.length === 1 ? '' : 's'} seleccionado{config.topicIds.length === 1 ? '' : 's'}
               </p>
             </div>
-            <span className="shrink-0 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600">
-              {showConfig ? 'Ocultar' : 'Abrir'}
-            </span>
-          </button>
-
-          {showConfig && (
-            <div id="practice-config" className="mt-4 space-y-4">
-              <ModeTabs mode={config.mode} onChange={actions.setMode} errorCount={errorCount} />
-              <FilterPanel
-                config={config}
-                onToggleUnit={actions.toggleUnit}
-                onSelectAllUnits={actions.selectAllUnits}
-                onSelectOnlyUnit={actions.selectOnlyUnit}
-                onToggleTopic={actions.toggleTopic}
-                onSelectAllTopics={actions.selectAllTopics}
-                onSelectOnlyTopic={actions.selectOnlyTopic}
-                onSetDifficulty={actions.setDifficulty}
-                onClearTopics={actions.clearTopics}
-              />
-              <ProgressSummary breakdown={breakdown} stats={stats} />
-            </div>
-          )}
+            <button
+              type="button"
+              onClick={() => setShowConfig(true)}
+              className="focus-ring inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
+              aria-haspopup="dialog"
+              aria-expanded={showConfig}
+              aria-controls="practice-config"
+            >
+              <Icon name="filter" className="h-4 w-4 text-blue-600" />
+              Configuración
+            </button>
+          </div>
+          <ProgressSummary breakdown={breakdown} stats={stats} />
         </div>
 
         <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_22rem]">
@@ -158,6 +149,50 @@ function App() {
           <span>El progreso se almacena localmente; no se envían respuestas a ningún servidor.</span>
         </footer>
       </div>
+
+      {showConfig && (
+        <div className="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Configuración de práctica">
+          <button
+            type="button"
+            className="absolute inset-0 bg-slate-950/35 backdrop-blur-[1px]"
+            aria-label="Cerrar configuración"
+            onClick={() => setShowConfig(false)}
+          />
+          <aside
+            id="practice-config"
+            className="absolute inset-y-0 right-0 flex w-full max-w-xl flex-col border-l border-slate-200 bg-[#f5f7fb] shadow-2xl"
+          >
+            <div className="flex items-center justify-between gap-3 border-b border-slate-200/80 bg-white/90 px-4 py-4 sm:px-5">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-600">Configuración</p>
+                <h2 className="text-lg font-bold text-slate-900">Práctica</h2>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowConfig(false)}
+                className="focus-ring inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+              >
+                <Icon name="x" className="h-4 w-4" />
+                Cerrar
+              </button>
+            </div>
+            <div className="flex-1 space-y-4 overflow-y-auto p-4 sm:p-5">
+              <ModeTabs mode={config.mode} onChange={actions.setMode} errorCount={errorCount} />
+              <FilterPanel
+                config={config}
+                onToggleUnit={actions.toggleUnit}
+                onSelectAllUnits={actions.selectAllUnits}
+                onSelectOnlyUnit={actions.selectOnlyUnit}
+                onToggleTopic={actions.toggleTopic}
+                onSelectAllTopics={actions.selectAllTopics}
+                onSelectOnlyTopic={actions.selectOnlyTopic}
+                onSetDifficulty={actions.setDifficulty}
+                onClearTopics={actions.clearTopics}
+              />
+            </div>
+          </aside>
+        </div>
+      )}
 
       <ResetDialog
         open={showReset}
