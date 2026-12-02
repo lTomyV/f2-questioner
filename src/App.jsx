@@ -10,9 +10,11 @@ import { QuestionCard } from './components/QuestionCard.jsx'
 import { CompletionScreen } from './components/CompletionScreen.jsx'
 import { EmptyState } from './components/EmptyState.jsx'
 import { ResetDialog } from './components/ResetDialog.jsx'
+import { Icon } from './components/Icon.jsx'
 
 function App() {
   const [showReset, setShowReset] = useState(false)
+  const [showConfig, setShowConfig] = useState(false)
   const {
     config,
     session,
@@ -54,20 +56,45 @@ function App() {
           </div>
         </section>
 
-        <div className="mb-6 space-y-4">
-          <ModeTabs mode={config.mode} onChange={actions.setMode} errorCount={errorCount} />
-          <FilterPanel
-            config={config}
-            onToggleUnit={actions.toggleUnit}
-            onSelectAllUnits={actions.selectAllUnits}
-            onSelectOnlyUnit={actions.selectOnlyUnit}
-            onToggleTopic={actions.toggleTopic}
-            onSelectAllTopics={actions.selectAllTopics}
-            onSelectOnlyTopic={actions.selectOnlyTopic}
-            onSetDifficulty={actions.setDifficulty}
-            onClearTopics={actions.clearTopics}
-          />
-          <ProgressSummary breakdown={breakdown} stats={stats} />
+        <div className="mb-6">
+          <button
+            type="button"
+            onClick={() => setShowConfig((v) => !v)}
+            className="focus-ring flex w-full items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-white/80 px-4 py-3 text-left shadow-sm shadow-slate-200/40 transition hover:bg-white sm:px-5"
+            aria-expanded={showConfig}
+            aria-controls="practice-config"
+          >
+            <div className="min-w-0">
+              <div className="flex items-center gap-2">
+                <Icon name="filter" className="h-4 w-4 text-blue-600" />
+                <span className="text-sm font-bold text-slate-900">Configuración de práctica</span>
+              </div>
+              <p className="mt-1 truncate text-xs text-slate-500">
+                {labelMode(config.mode)} · {labelDifficulty(config.difficulty)} · {config.topicIds.length} tema{config.topicIds.length === 1 ? '' : 's'} seleccionado{config.topicIds.length === 1 ? '' : 's'}
+              </p>
+            </div>
+            <span className="shrink-0 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600">
+              {showConfig ? 'Ocultar' : 'Abrir'}
+            </span>
+          </button>
+
+          {showConfig && (
+            <div id="practice-config" className="mt-4 space-y-4">
+              <ModeTabs mode={config.mode} onChange={actions.setMode} errorCount={errorCount} />
+              <FilterPanel
+                config={config}
+                onToggleUnit={actions.toggleUnit}
+                onSelectAllUnits={actions.selectAllUnits}
+                onSelectOnlyUnit={actions.selectOnlyUnit}
+                onToggleTopic={actions.toggleTopic}
+                onSelectAllTopics={actions.selectAllTopics}
+                onSelectOnlyTopic={actions.selectOnlyTopic}
+                onSetDifficulty={actions.setDifficulty}
+                onClearTopics={actions.clearTopics}
+              />
+              <ProgressSummary breakdown={breakdown} stats={stats} />
+            </div>
+          )}
         </div>
 
         <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_22rem]">
