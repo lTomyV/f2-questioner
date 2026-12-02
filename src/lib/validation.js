@@ -176,18 +176,29 @@ export function validateBank(bank, options = {}) {
 
   const ownCounts = new Map()
   const availableCounts = new Map()
+  const difficultiesByTopic = new Map()
+  const conceptsCoveredByTopic = new Map()
   for (const topic of EXAM_BLOCKS.flatMap((unit) => unit.topics)) {
     ownCounts.set(topic.id, 0)
     availableCounts.set(topic.id, 0)
+    difficultiesByTopic.set(topic.id, new Set())
+    conceptsCoveredByTopic.set(topic.id, new Set())
   }
   for (const question of questions) {
-    if (typeof question?.topicId === 'string' && ownCounts.has(question.topicId)) {
-      ownCounts.set(question.topicId, (ownCounts.get(question.topicId) || 0) + 1)
+    const topicId = question?.topicId
+    if (typeof topicId === 'string' && ownCounts.has(topicId)) {
+      ownCounts.set(topicId, (ownCounts.get(topicId) || 0) + 1)
+      if (VALID_DIFFICULTIES.has(question.difficulty)) {
+        difficultiesByTopic.get(topicId).add(question.difficulty)
+      }
+      if (Array.isArray(question.conceptIds)) {
+        for (const conceptId of question.conceptIds) conceptsCoveredByTopic.get(topicId).add(conceptId)
+      }
     }
     const topicIds = Array.isArray(question?.topicIds) ? [...new Set(question.topicIds)] : []
-    for (const topicId of topicIds) {
-      if (availableCounts.has(topicId)) {
-        availableCounts.set(topicId, (availableCounts.get(topicId) || 0) + 1)
+    for (const tid of topicIds) {
+      if (availableCounts.has(tid)) {
+        availableCounts.set(tid, (availableCounts.get(tid) || 0) + 1)
       }
     }
   }
@@ -196,7 +207,13 @@ export function validateBank(bank, options = {}) {
     for (const unit of EXAM_BLOCKS) {
       for (const topic of unit.topics) {
         const own = ownCounts.get(topic.id) || 0
-        push(errors, own < 1, `Coverage: el tema ${topic.id} no tiene preguntas propias`)
+        const difficulties = difficultiesByTopic.get(topic.id) || new Set()
+        const coveredConcepts = conceptsCoveredByTopic.get(topic.id) || new Set()
+        push(errors, own < 3, `Coverage: el tema ${topic.id} tiene ${own} preguntas propias; mínimo 3`)
+        push(errors, difficulties.size < 2, `Coverage: el tema ${topic.id} debe tener al menos 2 dificultades`)
+        for (const concept of topic.concepts || []) {
+          push(errors, !coveredConcepts.has(concept.id), `Coverage: el tema ${topic.id} no cubre el concepto ${concept.id}`)
+        }
       }
     }
   }
