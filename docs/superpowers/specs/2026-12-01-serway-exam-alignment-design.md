@@ -191,7 +191,8 @@ Contrato:
   source: {
     bookPage: 102,
     bookPages: [102, 103],
-    verification: 'textbook'
+    verification: 'textbook',
+    related: []
   }
 }
 ```
@@ -199,14 +200,71 @@ Contrato:
 Reglas:
 
 - `questions.json` tendrá `schemaVersion: 2`.
-- `topicIds` es opcional y se usa solo cuando la pregunta integra más de un tema.
+- `topicIds` es obligatorio, contiene al menos el tema principal y no admite
+  duplicados.
+- `topicId` debe estar incluido en `topicIds` y define la clasificación principal.
 - `conceptIds` es obligatorio y debe pertenecer al tema principal.
 - `difficulty` admite `facil`, `media` y `dificil`.
-- `source.bookPage` es obligatorio y debe estar dentro de un rango del tema.
+- `source.bookPage` es obligatorio y debe estar dentro de un rango del tema principal.
+- `source.related` contendrá una referencia impresa por cada tema secundario.
 - `verification` admite `textbook` o `solucionario`.
 - No se atribuirá una pregunta al solucionario si no existe una correspondencia
   identificable.
 - No se copiarán enunciados literales del libro.
+
+### Preguntas integradoras entre unidades
+
+Una pregunta puede combinar conceptos de más de una unidad. Ejemplo: conservación de
+la energía y conservación de la cantidad de movimiento en una colisión, o fuerza neta
+y trabajo realizado.
+
+La pregunta se clasifica así:
+
+```js
+{
+  id: 'FIS-150',
+  unitId: 'unit-2',
+  topicId: 'mechanical-energy-conservation',
+  topicIds: [
+    'mechanical-energy-conservation',
+    'particle-momentum'
+  ],
+  conceptIds: ['energy-conservation-collision'],
+  difficulty: 'dificil',
+  question: 'En una colisión aislada, ¿qué permite afirmar que la energía mecánica no se conserva aunque la cantidad de movimiento sí?',
+  source: {
+    bookPage: 199,
+    bookPages: [195, 202],
+    verification: 'textbook',
+    related: [
+      {
+        topicId: 'particle-momentum',
+        bookPage: 231,
+        bookPages: [227, 238]
+      }
+    ]
+  }
+}
+```
+
+Semántica:
+
+- `unitId` y `topicId` siguen siendo la clasificación principal y evitan contar dos
+  veces la pregunta en el total del banco.
+- `topicIds` incluye todos los temas relacionados, posiblemente de otras unidades.
+- La pregunta aparece si el filtro seleccionado intersecta cualquiera de sus
+  `topicIds`.
+- Si aparece por varios temas a la vez, se elimina por ID antes de construir la cola.
+- Cada referencia de `source.related` debe caer dentro de las páginas del tema
+  secundario correspondiente.
+- La UI muestra la unidad y el tema principales y una línea “Relacionada con” con los
+  temas secundarios.
+- La cobertura distingue preguntas propias de integradoras, pero el total del banco
+  cuenta cada ID una sola vez.
+
+No se impondrá un cupo artificial de preguntas integradoras. Se incluirán cuando la
+relación conceptual sea real y aporte valor, con una meta orientativa de 10 a 20
+preguntas de este tipo.
 
 ## 7. Auditoría del banco original
 
@@ -235,10 +293,12 @@ Objetivo: 90-115 preguntas activas.
 
 Criterios:
 
-- Mínimo 3 preguntas por tema.
+- Mínimo 3 preguntas propias por tema.
 - Los temas amplios deben cubrir todos sus conceptos internos y tener entre 5 y 10
-  preguntas.
+  preguntas propias.
 - Al menos dos niveles de dificultad por tema.
+- Las preguntas integradoras suman cobertura conceptual, pero no reemplazan el mínimo
+  de preguntas propias.
 - Prioridad a preguntas teóricas y conceptuales.
 - Cálculos simples solo cuando evalúen comprensión de una relación o condición.
 - Cuatro opciones plausibles, una sola correcta.
@@ -247,9 +307,17 @@ Criterios:
 
 Estados de cobertura:
 
-- **Cubierto:** cumple mínimo, conceptos y diversidad.
-- **Parcial:** tiene preguntas, pero falta un concepto o diversidad.
+- **Cubierto:** cumple el mínimo de propias, cubre sus conceptos entre preguntas propias
+  e integradoras y tiene diversidad de dificultad.
+- **Parcial:** tiene preguntas, pero falta un concepto, el mínimo propio o diversidad.
 - **Sin preguntas:** no tiene preguntas activas.
+
+Conteo:
+
+- El total del banco cuenta cada ID una sola vez.
+- Una pregunta integradora se contabiliza como propia solo en su tema principal.
+- En los demás temas de `topicIds` se contabiliza como integradora.
+- Los filtros y las rondas usan la unión sin duplicados.
 
 Las preguntas nuevas usarán IDs desde `FIS-111` en adelante.
 
@@ -274,23 +342,33 @@ Comportamiento:
 - “Todos los temas” selecciona los temas de las unidades activas.
 - “Ninguno” deja el conjunto vacío y muestra un estado vacío, no un error.
 - Los filtros se combinan por intersección.
-- “Todas las unidades” incluye solo preguntas activas del programa.
+- Una pregunta coincide si al menos uno de sus `topicIds` está seleccionado.
+- Las preguntas integradoras aparecen al estudiar cualquiera de sus unidades o temas.
+- El conjunto filtrado se deduplica por ID, aunque la pregunta coincida por varios
+  temas.
+- “Todas las unidades” incluye solo preguntas activas del programa y cuenta cada una
+  una sola vez.
 - La dificultad `all` no filtra.
 - Los filtros se persisten para restaurar la última configuración.
 
 Métricas dinámicas:
 
 - preguntas disponibles en el conjunto filtrado;
+- cuántas de ellas son propias y cuántas integradoras;
 - respondidas en la sesión;
 - pendientes en la ronda;
 - porcentaje de avance;
 - correctas e incorrectas.
 
+En la vista de una pregunta integradora se muestra “Relacionada con” y los temas
+secundarios. El progreso de una sesión cuenta la pregunta una vez, aunque se haya
+iniciado desde otra unidad.
+
 ## 10. Modos de práctica
 
 ### Aleatorio
 
-- Toma el conjunto filtrado.
+- Toma el conjunto filtrado, incluidas las integradoras que correspondan.
 - Genera una cola mezclada una sola vez.
 - Persiste la cola para que recargar no cambie el orden.
 - No repite preguntas dentro de la ronda.
@@ -300,14 +378,19 @@ Métricas dinámicas:
 
 - Permite enfocar una unidad o un tema.
 - Usa el mismo motor de cola.
+- Incluye las preguntas propias y las integradoras vinculadas a esa selección.
 - La clave de sesión incluye la selección enfocada.
 - Volver a una selección previa retoma su progreso.
+- Una misma pregunta integradora puede tener progreso independiente en dos sesiones
+  distintas; el historial global siempre conserva ambos intentos.
 - La UI ofrece atajos para comenzar una unidad o un tema, además del filtro manual.
 
 ### Repaso de errores
 
 - Construye la cola con preguntas cuyo último intento fue incorrecto.
-- Respeta los filtros activos.
+- Respeta los filtros activos, incluidas las integradoras.
+- Si una pregunta integradora tiene errores, puede aparecer al repasar cualquiera de sus
+  unidades o temas, sin duplicarse dentro de la misma ronda.
 - Permite reintentar y muestra la explicación.
 - Cada intento se agrega al historial global.
 - Acertar actualiza el último resultado, pero no borra los errores históricos.
@@ -408,8 +491,9 @@ Estructura:
 - **Panel de configuración:** modo, unidades, temas y dificultad.
 - **Resumen de progreso:** disponibles, respondidas, pendientes, porcentaje, aciertos.
 - **Progreso por unidad/tema:** barras compactas y detalle por tema.
-- **Pregunta:** unidad, tema, dificultad, página impresa, ID, progreso, enunciado,
-  cuatro alternativas, verificar, resultado, explicación y siguiente.
+- **Pregunta:** unidad y tema principales, temas relacionados cuando sea integradora,
+  dificultad, página impresa, ID, progreso, enunciado, cuatro alternativas, verificar,
+  resultado, explicación y siguiente.
 - **Finalización:** total, correctas, incorrectas, porcentaje y acciones.
 - **Diálogos:** confirmación de reinicio y avisos de almacenamiento.
 
@@ -433,22 +517,27 @@ Reglas de interacción:
 2. Cuatro opciones por pregunta.
 3. IDs de opciones únicos dentro de la pregunta.
 4. Respuesta correcta existente.
-5. Unidad y tema existentes.
-6. Tema perteneciente a la unidad.
-7. Conceptos válidos.
-8. Dificultad válida.
-9. Página impresa dentro del rango del tema.
-10. Verificación declarada.
-11. Enunciados no duplicados.
-12. Al menos una pregunta por tema.
-13. `schemaVersion` correcto.
-14. Total declarado consistente.
+5. Unidad y tema principales existentes.
+6. Tema principal perteneciente a la unidad principal.
+7. Todos los `topicIds` existentes, sin duplicados e incluyendo el tema principal.
+8. Conceptos válidos y pertenecientes al tema principal.
+9. Dificultad válida.
+10. Página impresa principal dentro del rango del tema principal.
+11. Cada referencia de `source.related` dentro del rango de su tema secundario.
+12. Verificación declarada.
+13. Enunciados no duplicados.
+14. Al menos una pregunta propia por tema y cobertura mínima configurada.
+15. `schemaVersion` correcto.
+16. Total declarado consistente.
+17. Ninguna pregunta integradora duplica su ID en una misma cola.
 
 `npm run build` ejecutará la validación antes de `vite build`.
 
 Pruebas unitarias con `node --test`:
 
 - filtrado combinado;
+- preguntas integradoras visibles desde ambas unidades;
+- deduplicación de integradoras cuando coinciden por varios temas;
 - claves de sesión estables;
 - mezcla sin repeticiones;
 - estadísticas de sesión;
@@ -477,8 +566,9 @@ La verificación final incluirá:
 
 `COVERAGE.md` incluirá:
 
-- tabla por unidad/tema con cantidad y estado;
+- tabla por unidad/tema con preguntas propias, integradoras, total disponible y estado;
 - conceptos cubiertos por tema;
+- cantidad de preguntas integradoras y sus vínculos entre unidades;
 - preguntas originales revisadas;
 - incorporadas y excluidas;
 - preguntas nuevas;
@@ -502,6 +592,8 @@ La verificación final incluirá:
 - Solo hay preguntas del programa en el banco activo.
 - Todos los temas tienen cobertura suficiente y documentada.
 - Los filtros funcionan individual y conjuntamente.
+- Las preguntas integradoras aparecen desde cualquiera de sus unidades o temas y no se
+  duplican en una ronda.
 - Los tres modos funcionan y conservan su progreso.
 - Una ronda no repite preguntas.
 - El repaso de errores conserva el historial.
