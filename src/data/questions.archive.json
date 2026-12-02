@@ -1,0 +1,3299 @@
+{
+  "metadata": {
+    "title": "Banco de preguntas teóricas - Física I",
+    "sourceReference": "Basado en los contenidos y secciones de Preguntas de Física para ciencias e ingeniería, Serway y Jewett, 7.ª edición, Volumen 1.",
+    "language": "es",
+    "version": "1.0.0",
+    "questionCount": 110,
+    "chapterCount": 22,
+    "format": "multiple_choice",
+    "notes": [
+      "Preguntas redactadas de forma original y conceptual; no son una transcripción literal del banco editorial.",
+      "Cada pregunta tiene cuatro opciones y una única respuesta correcta.",
+      "Las explicaciones sirven como retroalimentación después de responder.",
+      "Las respuestas se fundamentan en los principios físicos expuestos en el libro; no se utilizó un solucionario externo en esta versión."
+    ]
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Física y medición"
+    },
+    {
+      "number": 2,
+      "title": "Movimiento en una dimensión"
+    },
+    {
+      "number": 3,
+      "title": "Vectores"
+    },
+    {
+      "number": 4,
+      "title": "Movimiento en dos dimensiones"
+    },
+    {
+      "number": 5,
+      "title": "Las leyes del movimiento"
+    },
+    {
+      "number": 6,
+      "title": "Movimiento circular y otras aplicaciones de las leyes de Newton"
+    },
+    {
+      "number": 7,
+      "title": "Energía de un sistema"
+    },
+    {
+      "number": 8,
+      "title": "Conservación de energía"
+    },
+    {
+      "number": 9,
+      "title": "Cantidad de movimiento lineal y colisiones"
+    },
+    {
+      "number": 10,
+      "title": "Rotación de un objeto rígido en torno a un eje fijo"
+    },
+    {
+      "number": 11,
+      "title": "Cantidad de movimiento angular"
+    },
+    {
+      "number": 12,
+      "title": "Equilibrio estático y elasticidad"
+    },
+    {
+      "number": 13,
+      "title": "Gravitación universal"
+    },
+    {
+      "number": 14,
+      "title": "Mecánica de fluidos"
+    },
+    {
+      "number": 15,
+      "title": "Movimiento oscilatorio"
+    },
+    {
+      "number": 16,
+      "title": "Movimiento ondulatorio"
+    },
+    {
+      "number": 17,
+      "title": "Ondas sonoras"
+    },
+    {
+      "number": 18,
+      "title": "Sobreposición y ondas estacionarias"
+    },
+    {
+      "number": 19,
+      "title": "Temperatura"
+    },
+    {
+      "number": 20,
+      "title": "Primera ley de la termodinámica"
+    },
+    {
+      "number": 21,
+      "title": "Teoría cinética de los gases"
+    },
+    {
+      "number": 22,
+      "title": "Máquinas térmicas, entropía y segunda ley de la termodinámica"
+    }
+  ],
+  "questions": [
+    {
+      "id": "FIS-001",
+      "chapter": 1,
+      "chapterTitle": "Física y medición",
+      "topic": "Análisis dimensional",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué permite comprobar principalmente el análisis dimensional de una ecuación física?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que los dos miembros de la ecuación tengan dimensiones compatibles."
+        },
+        {
+          "id": "b",
+          "text": "Que la ecuación sea necesariamente verdadera en cualquier situación."
+        },
+        {
+          "id": "c",
+          "text": "Que los valores numéricos de ambos miembros sean siempre iguales."
+        },
+        {
+          "id": "d",
+          "text": "Que la ecuación no dependa de las constantes físicas."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La homogeneidad dimensional es una condición necesaria para que una ecuación física sea válida, pero no garantiza por sí sola que la relación sea correcta."
+    },
+    {
+      "id": "FIS-002",
+      "chapter": 1,
+      "chapterTitle": "Física y medición",
+      "topic": "Unidades del SI",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué se utilizan estándares de unidades reproducibles y estables?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para evitar la necesidad de instrumentos de medición."
+        },
+        {
+          "id": "b",
+          "text": "Para que toda magnitud física tenga el mismo valor numérico."
+        },
+        {
+          "id": "c",
+          "text": "Para que las mediciones puedan compararse y reproducirse en distintos lugares y momentos."
+        },
+        {
+          "id": "d",
+          "text": "Para eliminar por completo la incertidumbre experimental."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Un estándar confiable permite comunicar mediciones y repetir experimentos de manera consistente."
+    },
+    {
+      "id": "FIS-003",
+      "chapter": 1,
+      "chapterTitle": "Física y medición",
+      "topic": "Cifras significativas",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Al multiplicar dos mediciones, ¿cómo se determina normalmente la cantidad de cifras significativas del resultado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se suman las cifras significativas de ambos factores."
+        },
+        {
+          "id": "b",
+          "text": "Se conserva la cantidad de cifras significativas del factor que tenga menos."
+        },
+        {
+          "id": "c",
+          "text": "Se conserva siempre el número de decimales del primer factor."
+        },
+        {
+          "id": "d",
+          "text": "Se escribe siempre con seis cifras significativas."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "En productos y cocientes, la precisión del resultado queda limitada por la medición menos precisa, expresada mediante sus cifras significativas."
+    },
+    {
+      "id": "FIS-004",
+      "chapter": 1,
+      "chapterTitle": "Física y medición",
+      "topic": "Modelos físicos",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es la función principal de un modelo físico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reproducir todos los detalles microscópicos del sistema."
+        },
+        {
+          "id": "b",
+          "text": "Sustituir toda observación experimental."
+        },
+        {
+          "id": "c",
+          "text": "Garantizar que el sistema real nunca se aparte de la predicción."
+        },
+        {
+          "id": "d",
+          "text": "Representar de manera simplificada un sistema para describirlo y predecir su comportamiento."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Un modelo omite detalles que no son esenciales para el problema y permite concentrarse en los mecanismos relevantes."
+    },
+    {
+      "id": "FIS-005",
+      "chapter": 1,
+      "chapterTitle": "Física y medición",
+      "topic": "Estimación y orden de magnitud",
+      "difficulty": "baja",
+      "type": "multiple_choice",
+      "question": "¿Qué significa estimar una cantidad por orden de magnitud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calcularla con todas las cifras decimales posibles."
+        },
+        {
+          "id": "b",
+          "text": "Medirla sin asignarle unidades."
+        },
+        {
+          "id": "c",
+          "text": "Determinar aproximadamente la potencia de diez que caracteriza su valor."
+        },
+        {
+          "id": "d",
+          "text": "Redondearla siempre al entero más cercano."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "El orden de magnitud proporciona una escala aproximada y sirve para evaluar si un resultado es razonable."
+    },
+    {
+      "id": "FIS-006",
+      "chapter": 2,
+      "chapterTitle": "Movimiento en una dimensión",
+      "topic": "Desplazamiento y distancia",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Una persona camina y termina exactamente en el punto desde el que salió. ¿Qué afirmación es correcta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Su desplazamiento neto es cero, aunque la distancia recorrida puede ser distinta de cero."
+        },
+        {
+          "id": "b",
+          "text": "Tanto su desplazamiento como la distancia recorrida son cero."
+        },
+        {
+          "id": "c",
+          "text": "Su desplazamiento es igual a la distancia recorrida."
+        },
+        {
+          "id": "d",
+          "text": "La distancia recorrida debe ser negativa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "El desplazamiento depende solo de las posiciones inicial y final; la distancia suma la longitud total del trayecto."
+    },
+    {
+      "id": "FIS-007",
+      "chapter": 2,
+      "chapterTitle": "Movimiento en una dimensión",
+      "topic": "Velocidad media",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa la velocidad media de una partícula durante un intervalo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La distancia total dividida por el tiempo, sin importar la dirección."
+        },
+        {
+          "id": "b",
+          "text": "La velocidad instantánea al final del intervalo."
+        },
+        {
+          "id": "c",
+          "text": "La aceleración multiplicada por el desplazamiento."
+        },
+        {
+          "id": "d",
+          "text": "El desplazamiento dividido por el tiempo transcurrido."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La velocidad media es una magnitud vectorial definida por Δx/Δt en una dimensión; la rapidez media utiliza distancia recorrida."
+    },
+    {
+      "id": "FIS-008",
+      "chapter": 2,
+      "chapterTitle": "Movimiento en una dimensión",
+      "topic": "Aceleración",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Puede un objeto tener velocidad negativa y aceleración positiva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, porque velocidad y aceleración siempre tienen el mismo signo."
+        },
+        {
+          "id": "b",
+          "text": "Sí; por ejemplo, si se mueve en sentido negativo mientras su rapidez disminuye."
+        },
+        {
+          "id": "c",
+          "text": "No, porque la aceleración solo puede ser positiva cuando el objeto está en reposo."
+        },
+        {
+          "id": "d",
+          "text": "Sí, pero únicamente si la velocidad es cero."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El signo de la aceleración indica la dirección del cambio de velocidad, no necesariamente la dirección del movimiento."
+    },
+    {
+      "id": "FIS-009",
+      "chapter": 2,
+      "chapterTitle": "Movimiento en una dimensión",
+      "topic": "Caída libre",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Si se desprecia la resistencia del aire, ¿qué tienen en común dos objetos que se sueltan simultáneamente desde la misma altura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tienen la misma aceleración gravitacional, independientemente de sus masas."
+        },
+        {
+          "id": "b",
+          "text": "Tienen siempre la misma fuerza gravitacional."
+        },
+        {
+          "id": "c",
+          "text": "El objeto de mayor masa cae con mayor aceleración."
+        },
+        {
+          "id": "d",
+          "text": "El objeto de menor masa permanece más tiempo en el aire."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Cerca de la superficie terrestre, ambos objetos experimentan la misma aceleración g si la resistencia del aire es despreciable."
+    },
+    {
+      "id": "FIS-010",
+      "chapter": 2,
+      "chapterTitle": "Movimiento en una dimensión",
+      "topic": "Gráficas cinemáticas",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En una gráfica de posición en función del tiempo, ¿qué representa la pendiente de la tangente en un instante?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La aceleración media de todo el movimiento."
+        },
+        {
+          "id": "b",
+          "text": "El desplazamiento total desde el inicio."
+        },
+        {
+          "id": "c",
+          "text": "La velocidad instantánea en ese instante."
+        },
+        {
+          "id": "d",
+          "text": "La rapidez media desde el comienzo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La derivada de la posición respecto del tiempo es la velocidad instantánea."
+    },
+    {
+      "id": "FIS-011",
+      "chapter": 3,
+      "chapterTitle": "Vectores",
+      "topic": "Escalares y vectores",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál de las siguientes magnitudes es vectorial?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La temperatura."
+        },
+        {
+          "id": "b",
+          "text": "La velocidad."
+        },
+        {
+          "id": "c",
+          "text": "La masa."
+        },
+        {
+          "id": "d",
+          "text": "La energía."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La velocidad requiere módulo, dirección y sentido; masa, temperatura y energía son escalares."
+    },
+    {
+      "id": "FIS-012",
+      "chapter": 3,
+      "chapterTitle": "Vectores",
+      "topic": "Suma vectorial",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué propiedad de la suma de vectores permite cambiar el orden de los desplazamientos sin modificar el desplazamiento resultante?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La propiedad distributiva respecto del producto escalar."
+        },
+        {
+          "id": "b",
+          "text": "La propiedad de conservación de la energía."
+        },
+        {
+          "id": "c",
+          "text": "La propiedad de ortogonalidad."
+        },
+        {
+          "id": "d",
+          "text": "La propiedad conmutativa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La suma vectorial cumple A + B = B + A, por lo que el orden de suma no altera el vector resultante."
+    },
+    {
+      "id": "FIS-013",
+      "chapter": 3,
+      "chapterTitle": "Vectores",
+      "topic": "Componentes",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Si un vector se encuentra en el segundo cuadrante de un sistema cartesiano, ¿qué signos tienen sus componentes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ambas componentes positivas."
+        },
+        {
+          "id": "b",
+          "text": "Componente x positiva y componente y negativa."
+        },
+        {
+          "id": "c",
+          "text": "Componente x negativa y componente y positiva."
+        },
+        {
+          "id": "d",
+          "text": "Ambas componentes negativas."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "En el segundo cuadrante, la coordenada horizontal es negativa y la vertical es positiva."
+    },
+    {
+      "id": "FIS-014",
+      "chapter": 3,
+      "chapterTitle": "Vectores",
+      "topic": "Vectores unitarios",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué caracteriza a un vector unitario?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tiene módulo igual a uno y sirve para indicar una dirección."
+        },
+        {
+          "id": "b",
+          "text": "Tiene componentes iguales en todos los ejes."
+        },
+        {
+          "id": "c",
+          "text": "Carece de dirección y sentido."
+        },
+        {
+          "id": "d",
+          "text": "Su módulo depende de la unidad elegida para la masa."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Los vectores unitarios como i, j y k representan direcciones coordenadas y tienen módulo uno."
+    },
+    {
+      "id": "FIS-015",
+      "chapter": 3,
+      "chapterTitle": "Vectores",
+      "topic": "Igualdad de vectores",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuándo dos vectores son iguales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando tienen el mismo punto de aplicación, sin importar su dirección."
+        },
+        {
+          "id": "b",
+          "text": "Cuando sus componentes tienen signos opuestos."
+        },
+        {
+          "id": "c",
+          "text": "Cuando sus módulos son iguales, aunque apunten en direcciones diferentes."
+        },
+        {
+          "id": "d",
+          "text": "Cuando tienen el mismo módulo, dirección y sentido, aunque estén aplicados en puntos distintos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La igualdad vectorial depende de módulo y orientación; el punto de aplicación importa en ciertos efectos físicos, pero no en la igualdad matemática de vectores libres."
+    },
+    {
+      "id": "FIS-016",
+      "chapter": 4,
+      "chapterTitle": "Movimiento en dos dimensiones",
+      "topic": "Movimiento de proyectil",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Si se desprecia la resistencia del aire, ¿qué ocurre con la componente horizontal de la velocidad de un proyectil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumenta uniformemente por la gravedad."
+        },
+        {
+          "id": "b",
+          "text": "Permanece constante durante todo el vuelo."
+        },
+        {
+          "id": "c",
+          "text": "Disminuye hasta hacerse cero en el punto más alto."
+        },
+        {
+          "id": "d",
+          "text": "Cambia de signo en el punto más alto."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La aceleración gravitacional actúa verticalmente; no existe aceleración horizontal en el modelo ideal."
+    },
+    {
+      "id": "FIS-017",
+      "chapter": 4,
+      "chapterTitle": "Movimiento en dos dimensiones",
+      "topic": "Independencia de componentes",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué el movimiento horizontal y el vertical de un proyectil pueden analizarse por separado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque las componentes de la aceleración se determinan independientemente en cada eje."
+        },
+        {
+          "id": "b",
+          "text": "Porque el objeto tiene dos masas diferentes."
+        },
+        {
+          "id": "c",
+          "text": "Porque la gravedad actúa solo durante la mitad del vuelo."
+        },
+        {
+          "id": "d",
+          "text": "Porque la velocidad total es siempre constante."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Las ecuaciones vectoriales se separan en componentes; en el caso ideal ax = 0 y ay = -g."
+    },
+    {
+      "id": "FIS-018",
+      "chapter": 4,
+      "chapterTitle": "Movimiento en dos dimensiones",
+      "topic": "Movimiento circular uniforme",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En el movimiento circular uniforme, ¿hacia dónde apunta la aceleración?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En la dirección tangente al movimiento."
+        },
+        {
+          "id": "b",
+          "text": "En sentido opuesto a la velocidad, siempre."
+        },
+        {
+          "id": "c",
+          "text": "Hacia el centro de la trayectoria circular."
+        },
+        {
+          "id": "d",
+          "text": "Es nula porque la rapidez es constante."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Aunque el módulo de la velocidad sea constante, su dirección cambia; esa variación produce aceleración centrípeta."
+    },
+    {
+      "id": "FIS-019",
+      "chapter": 4,
+      "chapterTitle": "Movimiento en dos dimensiones",
+      "topic": "Aceleración tangencial y radial",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué componente de la aceleración cambia el módulo de la velocidad de una partícula que sigue una trayectoria curva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La componente radial exclusivamente."
+        },
+        {
+          "id": "b",
+          "text": "La componente tangencial."
+        },
+        {
+          "id": "c",
+          "text": "La componente perpendicular al plano de movimiento."
+        },
+        {
+          "id": "d",
+          "text": "Ninguna; solo la fuerza puede cambiar la rapidez."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La componente tangencial es paralela o antiparalela a la velocidad y modifica la rapidez; la radial cambia su dirección."
+    },
+    {
+      "id": "FIS-020",
+      "chapter": 4,
+      "chapterTitle": "Movimiento en dos dimensiones",
+      "topic": "Velocidad relativa",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo se obtiene la velocidad de A respecto de B en un marco clásico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sumando siempre los módulos de ambas velocidades."
+        },
+        {
+          "id": "b",
+          "text": "Multiplicando las velocidades de A y B."
+        },
+        {
+          "id": "c",
+          "text": "Dividiendo la velocidad de A por la de B."
+        },
+        {
+          "id": "d",
+          "text": "Restando la velocidad de B a la velocidad de A, ambas medidas desde el mismo marco."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La relación vectorial es v(A/B) = v(A) - v(B), siempre que ambas velocidades estén referidas al mismo sistema."
+    },
+    {
+      "id": "FIS-021",
+      "chapter": 5,
+      "chapterTitle": "Las leyes del movimiento",
+      "topic": "Primera ley de Newton",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué condición describe la primera ley de Newton?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Todo cuerpo necesita una fuerza neta constante para mantener su velocidad."
+        },
+        {
+          "id": "b",
+          "text": "La aceleración de un cuerpo siempre apunta en la dirección de su velocidad."
+        },
+        {
+          "id": "c",
+          "text": "Si la fuerza neta sobre un cuerpo es cero, permanece en reposo o en movimiento rectilíneo uniforme."
+        },
+        {
+          "id": "d",
+          "text": "La fuerza neta es igual a la masa dividida por la aceleración."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La primera ley expresa la inercia y define los marcos de referencia inerciales."
+    },
+    {
+      "id": "FIS-022",
+      "chapter": 5,
+      "chapterTitle": "Las leyes del movimiento",
+      "topic": "Segunda ley de Newton",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para una masa constante, ¿qué relación establece la segunda ley de Newton?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La aceleración es proporcional a la fuerza neta e inversamente proporcional a la masa."
+        },
+        {
+          "id": "b",
+          "text": "La aceleración es proporcional a la masa e independiente de la fuerza."
+        },
+        {
+          "id": "c",
+          "text": "La velocidad es siempre proporcional a la fuerza neta."
+        },
+        {
+          "id": "d",
+          "text": "La fuerza neta es igual al peso en cualquier situación."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La segunda ley se expresa como ΣF = ma para masa constante."
+    },
+    {
+      "id": "FIS-023",
+      "chapter": 5,
+      "chapterTitle": "Las leyes del movimiento",
+      "topic": "Tercera ley de Newton",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En un par de fuerzas de acción y reacción, ¿cuál es la relación correcta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Actúan sobre el mismo cuerpo y se cancelan siempre."
+        },
+        {
+          "id": "b",
+          "text": "Una fuerza es mayor si el cuerpo que la ejerce tiene mayor masa."
+        },
+        {
+          "id": "c",
+          "text": "Aparecen en instantes distintos y no están relacionadas."
+        },
+        {
+          "id": "d",
+          "text": "Tienen igual magnitud y direcciones opuestas, y actúan sobre cuerpos diferentes."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Las fuerzas de interacción aparecen en pares simultáneos y no se anulan entre sí en el diagrama de un solo cuerpo porque actúan sobre cuerpos distintos."
+    },
+    {
+      "id": "FIS-024",
+      "chapter": 5,
+      "chapterTitle": "Las leyes del movimiento",
+      "topic": "Masa y peso",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es la diferencia fundamental entre masa y peso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masa cambia con la ubicación y el peso no."
+        },
+        {
+          "id": "b",
+          "text": "La masa mide la inercia; el peso es la fuerza gravitacional sobre el objeto."
+        },
+        {
+          "id": "c",
+          "text": "El peso es una propiedad intrínseca independiente de la gravedad."
+        },
+        {
+          "id": "d",
+          "text": "La masa y el peso son la misma magnitud expresada en unidades diferentes."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La masa es una propiedad del cuerpo; el peso depende del campo gravitacional local y se calcula como mg cerca de la Tierra."
+    },
+    {
+      "id": "FIS-025",
+      "chapter": 5,
+      "chapterTitle": "Las leyes del movimiento",
+      "topic": "Fricción estática",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué afirmación describe correctamente la fricción estática?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se ajusta hasta un valor máximo para impedir el deslizamiento relativo entre superficies."
+        },
+        {
+          "id": "b",
+          "text": "Siempre tiene el valor μsN, incluso cuando no hay tendencia a deslizar."
+        },
+        {
+          "id": "c",
+          "text": "Actúa siempre en sentido contrario al movimiento del centro de masa."
+        },
+        {
+          "id": "d",
+          "text": "Solo aparece cuando dos superficies ya se están deslizando."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La fricción estática toma el valor necesario, hasta un máximo μsN, para evitar el deslizamiento."
+    },
+    {
+      "id": "FIS-026",
+      "chapter": 6,
+      "chapterTitle": "Movimiento circular y otras aplicaciones de las leyes de Newton",
+      "topic": "Fuerza centrípeta",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué significa la expresión fuerza centrípeta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es una fuerza adicional que siempre se suma al peso."
+        },
+        {
+          "id": "b",
+          "text": "Es una fuerza que apunta hacia afuera en un marco inercial."
+        },
+        {
+          "id": "c",
+          "text": "Es el nombre de la fuerza neta radial dirigida hacia el centro, no una nueva interacción fundamental."
+        },
+        {
+          "id": "d",
+          "text": "Es una fuerza que aparece únicamente cuando aumenta la rapidez."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La fuerza centrípeta es la resultante de las fuerzas reales en la dirección radial que produce la aceleración centrípeta."
+    },
+    {
+      "id": "FIS-027",
+      "chapter": 6,
+      "chapterTitle": "Movimiento circular y otras aplicaciones de las leyes de Newton",
+      "topic": "Movimiento circular no uniforme",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En un movimiento circular con rapidez variable, ¿cómo se descompone la aceleración?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Únicamente en una componente tangencial."
+        },
+        {
+          "id": "b",
+          "text": "En una componente radial que cambia la dirección de la velocidad y una tangencial que cambia su módulo."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente en una componente radial."
+        },
+        {
+          "id": "d",
+          "text": "En una componente paralela al eje de rotación y otra gravitacional."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El movimiento curvo con rapidez variable requiere ambas componentes: ar = v²/r y at = dv/dt."
+    },
+    {
+      "id": "FIS-028",
+      "chapter": 6,
+      "chapterTitle": "Movimiento circular y otras aplicaciones de las leyes de Newton",
+      "topic": "Marcos acelerados",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué puede introducirse una fuerza ficticia al analizar un movimiento desde un marco no inercial?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque la masa del objeto cambia al acelerar el marco."
+        },
+        {
+          "id": "b",
+          "text": "Porque las fuerzas reales desaparecen en un marco acelerado."
+        },
+        {
+          "id": "c",
+          "text": "Porque la fuerza gravitacional se transforma en una fuerza ficticia."
+        },
+        {
+          "id": "d",
+          "text": "Para aplicar una forma de las leyes de Newton dentro de un sistema de referencia acelerado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "En un marco acelerado se incorporan fuerzas inerciales aparentes para mantener la forma habitual de las ecuaciones de movimiento."
+    },
+    {
+      "id": "FIS-029",
+      "chapter": 6,
+      "chapterTitle": "Movimiento circular y otras aplicaciones de las leyes de Newton",
+      "topic": "Resistencia del fluido",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende habitualmente la fuerza de arrastre sobre un objeto que se mueve en un fluido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo de la masa del objeto."
+        },
+        {
+          "id": "b",
+          "text": "Únicamente de la aceleración gravitacional."
+        },
+        {
+          "id": "c",
+          "text": "De la velocidad relativa entre el objeto y el fluido, además de la forma y propiedades del medio."
+        },
+        {
+          "id": "d",
+          "text": "Del desplazamiento inicial, pero no de la velocidad."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "El arrastre depende del régimen del flujo: puede ser proporcional a v o a v², entre otros factores."
+    },
+    {
+      "id": "FIS-030",
+      "chapter": 6,
+      "chapterTitle": "Movimiento circular y otras aplicaciones de las leyes de Newton",
+      "topic": "Rapidez terminal",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué ocurre cuando un objeto en caída alcanza su rapidez terminal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fuerza neta es cero y su aceleración se anula."
+        },
+        {
+          "id": "b",
+          "text": "La gravedad deja de actuar sobre el objeto."
+        },
+        {
+          "id": "c",
+          "text": "La resistencia del aire se vuelve cero."
+        },
+        {
+          "id": "d",
+          "text": "La velocidad del objeto pasa a ser necesariamente cero."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "En la rapidez terminal, el arrastre equilibra al peso y la velocidad permanece constante."
+    },
+    {
+      "id": "FIS-031",
+      "chapter": 7,
+      "chapterTitle": "Energía de un sistema",
+      "topic": "Trabajo",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuándo realiza trabajo positivo una fuerza constante sobre un objeto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando es perpendicular al desplazamiento."
+        },
+        {
+          "id": "b",
+          "text": "Cuando apunta siempre en sentido opuesto al desplazamiento."
+        },
+        {
+          "id": "c",
+          "text": "Cuando el objeto permanece en reposo."
+        },
+        {
+          "id": "d",
+          "text": "Cuando tiene una componente en la dirección del desplazamiento."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El trabajo es el producto escalar F·Δr; una componente paralela al desplazamiento positiva produce trabajo positivo."
+    },
+    {
+      "id": "FIS-032",
+      "chapter": 7,
+      "chapterTitle": "Energía de un sistema",
+      "topic": "Teorema trabajo-energía",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué establece el teorema trabajo-energía cinética?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El trabajo neto es siempre igual a la energía potencial inicial."
+        },
+        {
+          "id": "b",
+          "text": "El trabajo neto realizado sobre un objeto es igual al cambio de su energía cinética."
+        },
+        {
+          "id": "c",
+          "text": "La energía cinética no puede cambiar si la masa es constante."
+        },
+        {
+          "id": "d",
+          "text": "El trabajo de cualquier fuerza es igual a la potencia por la distancia."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La relación Wneto = ΔK conecta el trabajo total con la variación de la energía cinética."
+    },
+    {
+      "id": "FIS-033",
+      "chapter": 7,
+      "chapterTitle": "Energía de un sistema",
+      "topic": "Fuerzas conservativas",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es una propiedad distintiva de una fuerza conservativa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El trabajo entre dos puntos es independiente de la trayectoria seguida."
+        },
+        {
+          "id": "b",
+          "text": "Su trabajo depende siempre de la rapidez del objeto."
+        },
+        {
+          "id": "c",
+          "text": "Su trabajo en cualquier trayectoria es necesariamente positivo."
+        },
+        {
+          "id": "d",
+          "text": "No puede asociarse con una energía potencial."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Para una fuerza conservativa, el trabajo en una trayectoria cerrada es cero y puede definirse una energía potencial."
+    },
+    {
+      "id": "FIS-034",
+      "chapter": 7,
+      "chapterTitle": "Energía de un sistema",
+      "topic": "Energía potencial",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué sucede con la energía potencial gravitacional cerca de la superficie terrestre cuando se eleva un objeto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuye porque la fuerza gravitacional apunta hacia abajo."
+        },
+        {
+          "id": "b",
+          "text": "Permanece constante porque la masa no cambia."
+        },
+        {
+          "id": "c",
+          "text": "Aumenta, si se mantiene fija la referencia y se incrementa la altura."
+        },
+        {
+          "id": "d",
+          "text": "Se transforma necesariamente en energía térmica."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Cerca de la superficie terrestre, Ug = mgh; al aumentar h, aumenta la energía potencial gravitacional."
+    },
+    {
+      "id": "FIS-035",
+      "chapter": 7,
+      "chapterTitle": "Energía de un sistema",
+      "topic": "Potencia",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué mide la potencia promedio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cantidad total de energía almacenada, sin considerar el tiempo."
+        },
+        {
+          "id": "b",
+          "text": "La rapidez con la que se transfiere energía o se realiza trabajo."
+        },
+        {
+          "id": "c",
+          "text": "La fuerza por unidad de desplazamiento."
+        },
+        {
+          "id": "d",
+          "text": "El cambio de velocidad por unidad de masa."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La potencia promedio es trabajo dividido por intervalo de tiempo, o energía transferida por unidad de tiempo."
+    },
+    {
+      "id": "FIS-036",
+      "chapter": 8,
+      "chapterTitle": "Conservación de energía",
+      "topic": "Sistema aislado",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué caracteriza a un sistema aislado respecto de la energía?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No puede contener fuerzas internas."
+        },
+        {
+          "id": "b",
+          "text": "Su energía cinética debe permanecer constante."
+        },
+        {
+          "id": "c",
+          "text": "No puede experimentar transformaciones entre formas de energía."
+        },
+        {
+          "id": "d",
+          "text": "No intercambia energía con su entorno; la energía total del sistema permanece constante."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "En un sistema aislado la energía total se conserva, aunque puede cambiar entre formas internas o macroscópicas."
+    },
+    {
+      "id": "FIS-037",
+      "chapter": 8,
+      "chapterTitle": "Conservación de energía",
+      "topic": "Energía mecánica",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuándo se conserva la energía mecánica K + U?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Siempre que el objeto se mueva a rapidez constante."
+        },
+        {
+          "id": "b",
+          "text": "Solo cuando la energía cinética es cero."
+        },
+        {
+          "id": "c",
+          "text": "Cuando el trabajo de las fuerzas no conservativas es nulo."
+        },
+        {
+          "id": "d",
+          "text": "Cuando actúa fricción cinética sobre el sistema sin disipación."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Si solo actúan fuerzas conservativas, la suma de energía cinética y potencial permanece constante."
+    },
+    {
+      "id": "FIS-038",
+      "chapter": 8,
+      "chapterTitle": "Conservación de energía",
+      "topic": "Fricción cinética",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué ocurre normalmente con la energía mecánica cuando hay fricción cinética?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parte de la energía mecánica se transforma en energía interna de las superficies y del entorno."
+        },
+        {
+          "id": "b",
+          "text": "La energía total del universo disminuye."
+        },
+        {
+          "id": "c",
+          "text": "La energía mecánica aumenta siempre."
+        },
+        {
+          "id": "d",
+          "text": "La fricción crea energía de la nada."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La fricción es no conservativa: reduce la energía mecánica disponible y aumenta la energía interna, sin violar la conservación total."
+    },
+    {
+      "id": "FIS-039",
+      "chapter": 8,
+      "chapterTitle": "Conservación de energía",
+      "topic": "Conservación de la energía",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Un objeto cae sin resistencia del aire. ¿Qué ocurre con la energía mecánica del sistema objeto-Tierra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuye continuamente porque el objeto pierde altura."
+        },
+        {
+          "id": "b",
+          "text": "Aumenta porque la rapidez del objeto crece."
+        },
+        {
+          "id": "c",
+          "text": "Se convierte íntegramente en calor antes de llegar al suelo."
+        },
+        {
+          "id": "d",
+          "text": "Permanece constante mientras la energía potencial gravitacional se transforma en cinética."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La gravedad es conservativa; sin resistencia, la disminución de Ug equivale al aumento de K."
+    },
+    {
+      "id": "FIS-040",
+      "chapter": 8,
+      "chapterTitle": "Conservación de energía",
+      "topic": "Potencia y rendimiento",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Dos máquinas realizan el mismo trabajo, pero una lo hace en menos tiempo. ¿Qué se puede afirmar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ambas desarrollan la misma potencia porque el trabajo es igual."
+        },
+        {
+          "id": "b",
+          "text": "La máquina que tarda menos desarrolla mayor potencia promedio."
+        },
+        {
+          "id": "c",
+          "text": "La máquina más lenta tiene mayor potencia."
+        },
+        {
+          "id": "d",
+          "text": "La potencia no depende del intervalo de tiempo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Pprom = W/Δt; para igual trabajo, menor tiempo implica mayor potencia."
+    },
+    {
+      "id": "FIS-041",
+      "chapter": 9,
+      "chapterTitle": "Cantidad de movimiento lineal y colisiones",
+      "topic": "Cantidad de movimiento",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo se define la cantidad de movimiento lineal de una partícula?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como el producto de su masa por su velocidad vectorial."
+        },
+        {
+          "id": "b",
+          "text": "Como el producto de masa por aceleración."
+        },
+        {
+          "id": "c",
+          "text": "Como la energía cinética dividida por el tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Como la fuerza neta multiplicada por la distancia."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La cantidad de movimiento p = mv es vectorial y apunta en la misma dirección que la velocidad."
+    },
+    {
+      "id": "FIS-042",
+      "chapter": 9,
+      "chapterTitle": "Cantidad de movimiento lineal y colisiones",
+      "topic": "Impulso",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa el impulso neto aplicado a un objeto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cambio de su energía potencial únicamente."
+        },
+        {
+          "id": "b",
+          "text": "La masa multiplicada por el desplazamiento."
+        },
+        {
+          "id": "c",
+          "text": "El cambio de su cantidad de movimiento."
+        },
+        {
+          "id": "d",
+          "text": "La energía transferida por unidad de tiempo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "El teorema impulso-cantidad de movimiento establece J = Δp."
+    },
+    {
+      "id": "FIS-043",
+      "chapter": 9,
+      "chapterTitle": "Cantidad de movimiento lineal y colisiones",
+      "topic": "Conservación del momento",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿En qué condición se conserva la cantidad de movimiento total de un sistema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando las fuerzas internas son nulas."
+        },
+        {
+          "id": "b",
+          "text": "Cuando el impulso externo neto sobre el sistema es cero."
+        },
+        {
+          "id": "c",
+          "text": "Cuando todos los cuerpos tienen la misma masa."
+        },
+        {
+          "id": "d",
+          "text": "Cuando la energía cinética total permanece constante."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Las fuerzas internas se cancelan en pares al considerar el sistema completo; el momento total cambia solo por impulso externo."
+    },
+    {
+      "id": "FIS-044",
+      "chapter": 9,
+      "chapterTitle": "Cantidad de movimiento lineal y colisiones",
+      "topic": "Colisión elástica",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué cantidades se conservan en una colisión perfectamente elástica de un sistema aislado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo la energía potencial gravitacional."
+        },
+        {
+          "id": "b",
+          "text": "Solo la rapidez de cada objeto por separado."
+        },
+        {
+          "id": "c",
+          "text": "La energía cinética, pero no la cantidad de movimiento."
+        },
+        {
+          "id": "d",
+          "text": "La cantidad de movimiento total y la energía cinética total."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "En una colisión elástica se conservan el momento total y la energía cinética total."
+    },
+    {
+      "id": "FIS-045",
+      "chapter": 9,
+      "chapterTitle": "Cantidad de movimiento lineal y colisiones",
+      "topic": "Centro de masa",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué describe el movimiento del centro de masa de un sistema de partículas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El movimiento de la partícula de mayor masa exclusivamente."
+        },
+        {
+          "id": "b",
+          "text": "La trayectoria promedio geométrica, sin relación con las fuerzas."
+        },
+        {
+          "id": "c",
+          "text": "El movimiento global del sistema determinado por la fuerza externa neta."
+        },
+        {
+          "id": "d",
+          "text": "El movimiento relativo de las partículas internas únicamente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La aceleración del centro de masa satisface M aCM = Fexterna neta."
+    },
+    {
+      "id": "FIS-046",
+      "chapter": 10,
+      "chapterTitle": "Rotación de un objeto rígido en torno a un eje fijo",
+      "topic": "Cinemática angular",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa la velocidad angular de un objeto rígido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La rapidez de cambio de su desplazamiento angular y el sentido de su eje de rotación."
+        },
+        {
+          "id": "b",
+          "text": "La rapidez lineal de cualquier punto del objeto."
+        },
+        {
+          "id": "c",
+          "text": "La variación de la masa respecto del tiempo."
+        },
+        {
+          "id": "d",
+          "text": "El cambio de energía cinética por unidad de tiempo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La velocidad angular describe el cambio de orientación del cuerpo por unidad de tiempo."
+    },
+    {
+      "id": "FIS-047",
+      "chapter": 10,
+      "chapterTitle": "Rotación de un objeto rígido en torno a un eje fijo",
+      "topic": "Relación lineal-angular",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para un punto de un objeto rígido que gira alrededor de un eje fijo, ¿cómo se relacionan la rapidez lineal tangencial y la angular?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La rapidez tangencial es igual a la rapidez angular dividida por el radio."
+        },
+        {
+          "id": "b",
+          "text": "La rapidez tangencial es independiente de la distancia al eje."
+        },
+        {
+          "id": "c",
+          "text": "La rapidez tangencial es igual al cuadrado de la velocidad angular."
+        },
+        {
+          "id": "d",
+          "text": "La rapidez tangencial es igual al producto de la rapidez angular por la distancia al eje."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La relación v = ωr muestra que los puntos más alejados del eje tienen mayor rapidez lineal para una misma ω."
+    },
+    {
+      "id": "FIS-048",
+      "chapter": 10,
+      "chapterTitle": "Rotación de un objeto rígido en torno a un eje fijo",
+      "topic": "Momento de inercia",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende el momento de inercia de un cuerpo respecto de un eje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo de la masa total, sin importar su distribución."
+        },
+        {
+          "id": "b",
+          "text": "De la distribución de la masa respecto del eje de rotación."
+        },
+        {
+          "id": "c",
+          "text": "Solo del volumen geométrico del cuerpo."
+        },
+        {
+          "id": "d",
+          "text": "De la rapidez angular inicial, pero no de la geometría."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El momento de inercia I = Σmr² pondera la masa según el cuadrado de su distancia al eje."
+    },
+    {
+      "id": "FIS-049",
+      "chapter": 10,
+      "chapterTitle": "Rotación de un objeto rígido en torno a un eje fijo",
+      "topic": "Torque",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué determina la magnitud del torque de una fuerza respecto de un eje?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fuerza, el brazo de palanca perpendicular y el ángulo entre la fuerza y el brazo."
+        },
+        {
+          "id": "b",
+          "text": "Únicamente la masa del objeto."
+        },
+        {
+          "id": "c",
+          "text": "La fuerza multiplicada por el tiempo durante el que actúa."
+        },
+        {
+          "id": "d",
+          "text": "La energía cinética del cuerpo dividida por el radio."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "El torque tiene módulo τ = rF senθ; depende de la componente perpendicular de la fuerza."
+    },
+    {
+      "id": "FIS-050",
+      "chapter": 10,
+      "chapterTitle": "Rotación de un objeto rígido en torno a un eje fijo",
+      "topic": "Rodamiento sin deslizamiento",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para una rueda que rueda sin deslizar sobre una superficie fija, ¿qué relación se cumple entre la rapidez del centro y la angular?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vCM = ω/R."
+        },
+        {
+          "id": "b",
+          "text": "vCM = ωR²."
+        },
+        {
+          "id": "c",
+          "text": "vCM = ωR."
+        },
+        {
+          "id": "d",
+          "text": "vCM = 0 cualquiera que sea ω."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La condición de rodamiento puro vincula la traslación del centro con la rotación: vCM = ωR."
+    },
+    {
+      "id": "FIS-051",
+      "chapter": 11,
+      "chapterTitle": "Cantidad de movimiento angular",
+      "topic": "Definición de momento angular",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo se define el momento angular de una partícula respecto de un origen?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como el producto escalar entre posición y velocidad."
+        },
+        {
+          "id": "b",
+          "text": "Como el producto vectorial entre su vector de posición y su cantidad de movimiento."
+        },
+        {
+          "id": "c",
+          "text": "Como la masa multiplicada por la aceleración angular."
+        },
+        {
+          "id": "d",
+          "text": "Como el torque dividido por el tiempo."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El momento angular es L = r × p; su dirección se determina con la regla de la mano derecha."
+    },
+    {
+      "id": "FIS-052",
+      "chapter": 11,
+      "chapterTitle": "Cantidad de movimiento angular",
+      "topic": "Torque y momento angular",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué relación existe entre el torque externo neto y el momento angular de un sistema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El torque externo neto es siempre igual al momento angular."
+        },
+        {
+          "id": "b",
+          "text": "El torque no puede modificar el momento angular."
+        },
+        {
+          "id": "c",
+          "text": "El momento angular cambia únicamente cuando cambia la masa."
+        },
+        {
+          "id": "d",
+          "text": "El torque externo neto es igual a la rapidez de cambio del momento angular."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La ecuación fundamental es τext = dL/dt."
+    },
+    {
+      "id": "FIS-053",
+      "chapter": 11,
+      "chapterTitle": "Cantidad de movimiento angular",
+      "topic": "Conservación del momento angular",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuándo se conserva el momento angular total de un sistema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cuando la energía cinética es constante."
+        },
+        {
+          "id": "b",
+          "text": "Cuando cada partícula permanece en reposo."
+        },
+        {
+          "id": "c",
+          "text": "Cuando el torque externo neto respecto del punto considerado es cero."
+        },
+        {
+          "id": "d",
+          "text": "Cuando todas las fuerzas internas son cero."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Sin torque externo neto, dL/dt = 0 y el momento angular total permanece constante."
+    },
+    {
+      "id": "FIS-054",
+      "chapter": 11,
+      "chapterTitle": "Cantidad de movimiento angular",
+      "topic": "Patinador giratorio",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Un patinador acerca los brazos al cuerpo mientras gira. Si el torque externo es despreciable, ¿qué ocurre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumenta su rapidez angular porque disminuye su momento de inercia."
+        },
+        {
+          "id": "b",
+          "text": "Disminuye su rapidez angular porque disminuye su momento de inercia."
+        },
+        {
+          "id": "c",
+          "text": "Su momento angular disminuye proporcionalmente al radio."
+        },
+        {
+          "id": "d",
+          "text": "Su energía cinética rotacional permanece necesariamente constante."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La conservación L = Iω implica que, al reducir I, aumenta ω. La energía cinética rotacional puede aumentar por el trabajo muscular."
+    },
+    {
+      "id": "FIS-055",
+      "chapter": 11,
+      "chapterTitle": "Cantidad de movimiento angular",
+      "topic": "Giroscopios",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué el eje de un giroscopio puede experimentar precesión al aplicarse un torque?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque el momento angular desaparece inmediatamente."
+        },
+        {
+          "id": "b",
+          "text": "Porque el torque es siempre paralelo a la velocidad lineal."
+        },
+        {
+          "id": "c",
+          "text": "Porque la gravedad deja de actuar sobre el giroscopio."
+        },
+        {
+          "id": "d",
+          "text": "Porque el torque cambia la dirección del vector momento angular."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El torque modifica el vector L; cuando el cambio es perpendicular a L, puede cambiar su dirección y producir precesión."
+    },
+    {
+      "id": "FIS-056",
+      "chapter": 12,
+      "chapterTitle": "Equilibrio estático y elasticidad",
+      "topic": "Equilibrio estático",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué condiciones debe cumplir un cuerpo rígido para estar en equilibrio estático?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo la fuerza neta debe ser cero."
+        },
+        {
+          "id": "b",
+          "text": "La fuerza externa neta y el torque externo neto deben ser cero."
+        },
+        {
+          "id": "c",
+          "text": "Solo el torque neto debe ser cero."
+        },
+        {
+          "id": "d",
+          "text": "La velocidad angular debe ser máxima y constante."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El equilibrio traslacional exige ΣF = 0 y el rotacional exige Στ = 0."
+    },
+    {
+      "id": "FIS-057",
+      "chapter": 12,
+      "chapterTitle": "Equilibrio estático y elasticidad",
+      "topic": "Torque de equilibrio",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué el punto respecto del cual se calculan los torques puede elegirse convenientemente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque en equilibrio el torque neto es cero respecto de cualquier origen, y una elección adecuada simplifica el cálculo."
+        },
+        {
+          "id": "b",
+          "text": "Porque el torque depende solo del origen y nunca de las fuerzas."
+        },
+        {
+          "id": "c",
+          "text": "Porque elegir el centro de masa hace desaparecer todas las fuerzas."
+        },
+        {
+          "id": "d",
+          "text": "Porque el torque neto solo puede calcularse respecto del suelo."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "En equilibrio, el torque neto es cero respecto de cualquier punto; elegir un punto por el que pasan fuerzas desconocidas puede eliminarlas de la ecuación de torques."
+    },
+    {
+      "id": "FIS-058",
+      "chapter": 12,
+      "chapterTitle": "Equilibrio estático y elasticidad",
+      "topic": "Centro de gravedad",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa el centro de gravedad de un cuerpo en un campo gravitacional uniforme?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El punto geométrico más alto del cuerpo."
+        },
+        {
+          "id": "b",
+          "text": "El punto donde necesariamente se concentra toda su masa."
+        },
+        {
+          "id": "c",
+          "text": "El punto donde puede considerarse aplicada la fuerza gravitacional total."
+        },
+        {
+          "id": "d",
+          "text": "El punto donde el torque gravitacional siempre es máximo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "En un campo uniforme, la fuerza gravitacional distribuida equivale a una fuerza resultante aplicada en el centro de gravedad."
+    },
+    {
+      "id": "FIS-059",
+      "chapter": 12,
+      "chapterTitle": "Equilibrio estático y elasticidad",
+      "topic": "Estabilidad",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué caracteriza a un equilibrio estable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una pequeña perturbación aleja aún más al cuerpo del equilibrio."
+        },
+        {
+          "id": "b",
+          "text": "Una pequeña perturbación produce una tendencia restauradora hacia la posición de equilibrio."
+        },
+        {
+          "id": "c",
+          "text": "El cuerpo no puede experimentar ningún desplazamiento."
+        },
+        {
+          "id": "d",
+          "text": "La energía potencial es máxima en la posición de equilibrio."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "En un equilibrio estable, la energía potencial suele tener un mínimo local y la fuerza tiende a restaurar la posición."
+    },
+    {
+      "id": "FIS-060",
+      "chapter": 12,
+      "chapterTitle": "Equilibrio estático y elasticidad",
+      "topic": "Elasticidad",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué expresa el módulo de Young en el régimen elástico lineal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La relación entre fuerza y velocidad."
+        },
+        {
+          "id": "b",
+          "text": "La relación entre presión y volumen de un fluido."
+        },
+        {
+          "id": "c",
+          "text": "La energía total absorbida durante la fractura."
+        },
+        {
+          "id": "d",
+          "text": "La relación entre el esfuerzo normal y la deformación unitaria longitudinal."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El módulo de Young Y = esfuerzo/deformación mide la rigidez longitudinal del material en el rango lineal."
+    },
+    {
+      "id": "FIS-061",
+      "chapter": 13,
+      "chapterTitle": "Gravitación universal",
+      "topic": "Ley de gravitación",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo depende la magnitud de la fuerza gravitacional entre dos masas puntuales de su separación?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es inversamente proporcional a la distancia."
+        },
+        {
+          "id": "b",
+          "text": "Es directamente proporcional al cuadrado de la distancia."
+        },
+        {
+          "id": "c",
+          "text": "Es inversamente proporcional al cuadrado de la distancia entre ellas."
+        },
+        {
+          "id": "d",
+          "text": "No depende de la distancia."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La ley de Newton establece F = Gm1m2/r²."
+    },
+    {
+      "id": "FIS-062",
+      "chapter": 13,
+      "chapterTitle": "Gravitación universal",
+      "topic": "Campo gravitacional",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa el campo gravitacional en un punto?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fuerza gravitacional por unidad de masa que experimentaría una masa de prueba allí."
+        },
+        {
+          "id": "b",
+          "text": "La energía potencial por unidad de volumen."
+        },
+        {
+          "id": "c",
+          "text": "La masa total de todos los cuerpos cercanos."
+        },
+        {
+          "id": "d",
+          "text": "La fuerza gravitacional total, independientemente de la masa de prueba."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "El campo g = F/m describe la influencia gravitacional de las fuentes en cada punto del espacio."
+    },
+    {
+      "id": "FIS-063",
+      "chapter": 13,
+      "chapterTitle": "Gravitación universal",
+      "topic": "Leyes de Kepler",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué establece la segunda ley de Kepler?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Las órbitas planetarias son círculos perfectos."
+        },
+        {
+          "id": "b",
+          "text": "El cuadrado del periodo es proporcional al cubo del radio de cualquier órbita."
+        },
+        {
+          "id": "c",
+          "text": "Todos los planetas se mueven con rapidez constante."
+        },
+        {
+          "id": "d",
+          "text": "La línea que une un planeta con el Sol barre áreas iguales en tiempos iguales."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La segunda ley de Kepler expresa la conservación del momento angular orbital: la velocidad areolar es constante."
+    },
+    {
+      "id": "FIS-064",
+      "chapter": 13,
+      "chapterTitle": "Gravitación universal",
+      "topic": "Órbitas circulares",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En una órbita circular, ¿qué proporciona la fuerza centrípeta necesaria para mantener al satélite en órbita?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una fuerza de empuje permanente del motor del satélite."
+        },
+        {
+          "id": "b",
+          "text": "La atracción gravitacional del cuerpo central."
+        },
+        {
+          "id": "c",
+          "text": "La fuerza normal de una superficie orbital."
+        },
+        {
+          "id": "d",
+          "text": "La resistencia del medio interplanetario."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "En una órbita circular ideal, la gravedad actúa como fuerza radial centrípeta."
+    },
+    {
+      "id": "FIS-065",
+      "chapter": 13,
+      "chapterTitle": "Gravitación universal",
+      "topic": "Energía orbital",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué afirmación caracteriza a un satélite ligado gravitacionalmente en una órbita kepleriana?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Su energía mecánica total es negativa si se toma cero en el infinito."
+        },
+        {
+          "id": "b",
+          "text": "Su energía potencial gravitacional es positiva y mayor que la cinética."
+        },
+        {
+          "id": "c",
+          "text": "Su energía mecánica total es siempre cero."
+        },
+        {
+          "id": "d",
+          "text": "No tiene energía cinética porque permanece en órbita."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Con U = 0 en el infinito, una órbita ligada tiene energía total negativa; el satélite no dispone de energía suficiente para escapar."
+    },
+    {
+      "id": "FIS-066",
+      "chapter": 14,
+      "chapterTitle": "Mecánica de fluidos",
+      "topic": "Presión",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo se define la presión promedio ejercida sobre una superficie?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como la fuerza tangencial multiplicada por el área."
+        },
+        {
+          "id": "b",
+          "text": "Como la masa por unidad de volumen."
+        },
+        {
+          "id": "c",
+          "text": "Como la componente normal de la fuerza dividida por el área."
+        },
+        {
+          "id": "d",
+          "text": "Como la energía potencial por unidad de masa."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La presión es fuerza normal por unidad de área: P = F⊥/A."
+    },
+    {
+      "id": "FIS-067",
+      "chapter": 14,
+      "chapterTitle": "Mecánica de fluidos",
+      "topic": "Presión hidrostática",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En un fluido en reposo de densidad uniforme, ¿cómo cambia la presión al aumentar la profundidad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuye linealmente con la profundidad."
+        },
+        {
+          "id": "b",
+          "text": "Aumenta linealmente con la profundidad."
+        },
+        {
+          "id": "c",
+          "text": "Permanece constante a cualquier profundidad."
+        },
+        {
+          "id": "d",
+          "text": "Depende únicamente del área del recipiente."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La presión manométrica hidrostática es ρgh; depende de la densidad, gravedad y profundidad."
+    },
+    {
+      "id": "FIS-068",
+      "chapter": 14,
+      "chapterTitle": "Mecánica de fluidos",
+      "topic": "Principio de Arquímedes",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿A qué equivale la fuerza de flotación sobre un cuerpo sumergido en un fluido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Al peso total del cuerpo en todos los casos."
+        },
+        {
+          "id": "b",
+          "text": "A la presión atmosférica multiplicada por el volumen del cuerpo."
+        },
+        {
+          "id": "c",
+          "text": "A la masa del fluido desplazado dividida por el tiempo."
+        },
+        {
+          "id": "d",
+          "text": "Al peso del fluido desplazado."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El principio de Arquímedes establece que el empuje ascendente equivale al peso del fluido desplazado."
+    },
+    {
+      "id": "FIS-069",
+      "chapter": 14,
+      "chapterTitle": "Mecánica de fluidos",
+      "topic": "Ecuación de continuidad",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para un fluido ideal e incompresible en flujo estacionario, ¿qué ocurre con el producto del área transversal por la rapidez?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumenta siempre en la dirección del movimiento."
+        },
+        {
+          "id": "b",
+          "text": "Disminuye cuando el tubo se estrecha."
+        },
+        {
+          "id": "c",
+          "text": "Permanece constante a lo largo de un tubo de flujo."
+        },
+        {
+          "id": "d",
+          "text": "Es igual a la presión en cada punto."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La continuidad expresa conservación del caudal: A1v1 = A2v2 para un fluido incompresible."
+    },
+    {
+      "id": "FIS-070",
+      "chapter": 14,
+      "chapterTitle": "Mecánica de fluidos",
+      "topic": "Ecuación de Bernoulli",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En un flujo ideal estacionario y a igual altura, ¿qué relación predice Bernoulli entre presión y rapidez?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donde la rapidez del fluido es mayor, la presión estática es menor."
+        },
+        {
+          "id": "b",
+          "text": "Donde la rapidez es mayor, la presión también debe ser mayor."
+        },
+        {
+          "id": "c",
+          "text": "La presión es independiente de la rapidez."
+        },
+        {
+          "id": "d",
+          "text": "La suma de presión y rapidez siempre es cero."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A igual altura, P + ½ρv² es constante; un aumento en la rapidez se acompaña de una disminución de presión."
+    },
+    {
+      "id": "FIS-071",
+      "chapter": 15,
+      "chapterTitle": "Movimiento oscilatorio",
+      "topic": "Movimiento armónico simple",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué condición caracteriza a un movimiento armónico simple?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fuerza es constante y apunta siempre en la dirección del movimiento."
+        },
+        {
+          "id": "b",
+          "text": "La rapidez permanece constante durante la oscilación."
+        },
+        {
+          "id": "c",
+          "text": "La aceleración es siempre cero en los extremos."
+        },
+        {
+          "id": "d",
+          "text": "La fuerza restauradora o aceleración es proporcional al desplazamiento y apunta hacia el equilibrio."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "En el MAS, a = -ω²x; la aceleración es proporcional y opuesta al desplazamiento."
+    },
+    {
+      "id": "FIS-072",
+      "chapter": 15,
+      "chapterTitle": "Movimiento oscilatorio",
+      "topic": "Sistema masa-resorte",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende el periodo de un oscilador ideal formado por una masa y un resorte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Únicamente de la amplitud inicial."
+        },
+        {
+          "id": "b",
+          "text": "De la masa y de la constante elástica del resorte, no de la amplitud en el régimen ideal."
+        },
+        {
+          "id": "c",
+          "text": "De la velocidad inicial, pero no de la masa."
+        },
+        {
+          "id": "d",
+          "text": "Del valor de g en cualquier orientación del resorte."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El periodo ideal es T = 2π√(m/k), independiente de la amplitud para un resorte lineal."
+    },
+    {
+      "id": "FIS-073",
+      "chapter": 15,
+      "chapterTitle": "Movimiento oscilatorio",
+      "topic": "Energía oscilatoria",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En un oscilador armónico simple ideal, ¿dónde es máxima la energía cinética?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En la posición de equilibrio."
+        },
+        {
+          "id": "b",
+          "text": "En los extremos de la oscilación."
+        },
+        {
+          "id": "c",
+          "text": "Es constante e igual a cero."
+        },
+        {
+          "id": "d",
+          "text": "En los puntos donde la aceleración tiene magnitud máxima."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "En el equilibrio la rapidez es máxima y la energía cinética alcanza su máximo; en los extremos la rapidez es cero."
+    },
+    {
+      "id": "FIS-074",
+      "chapter": 15,
+      "chapterTitle": "Movimiento oscilatorio",
+      "topic": "Péndulo simple",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para oscilaciones pequeñas, ¿de qué depende el periodo de un péndulo simple ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la masa de la esfera y del material del hilo."
+        },
+        {
+          "id": "b",
+          "text": "Únicamente de la amplitud angular."
+        },
+        {
+          "id": "c",
+          "text": "De la longitud del péndulo y de la aceleración gravitacional local."
+        },
+        {
+          "id": "d",
+          "text": "De la velocidad máxima de la esfera."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Para ángulos pequeños, T = 2π√(L/g); la masa no interviene."
+    },
+    {
+      "id": "FIS-075",
+      "chapter": 15,
+      "chapterTitle": "Movimiento oscilatorio",
+      "topic": "Amortiguamiento y resonancia",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué sucede en un oscilador forzado cuando la frecuencia de excitación se aproxima a la frecuencia natural, con amortiguamiento débil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La amplitud se vuelve exactamente cero."
+        },
+        {
+          "id": "b",
+          "text": "La amplitud de respuesta puede aumentar notablemente por resonancia."
+        },
+        {
+          "id": "c",
+          "text": "El sistema deja de intercambiar energía con la fuerza externa."
+        },
+        {
+          "id": "d",
+          "text": "La frecuencia natural cambia necesariamente hasta igualar la excitación."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Cerca de la resonancia, la transferencia de energía puede producir una amplitud grande; el amortiguamiento limita el máximo."
+    },
+    {
+      "id": "FIS-076",
+      "chapter": 16,
+      "chapterTitle": "Movimiento ondulatorio",
+      "topic": "Propagación de ondas",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En una onda mecánica que se propaga por una cuerda, ¿qué se transporta a lo largo de la cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Materia de manera neta a la misma velocidad que la onda."
+        },
+        {
+          "id": "b",
+          "text": "Las partículas de la cuerda desde la fuente hasta el extremo."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente temperatura, sin transferencia de energía."
+        },
+        {
+          "id": "d",
+          "text": "Energía y cantidad de movimiento, mientras las partículas del medio oscilan alrededor de sus posiciones de equilibrio."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La onda propaga una perturbación y energía; los elementos del medio oscilan localmente y no avanzan junto con la onda."
+    },
+    {
+      "id": "FIS-077",
+      "chapter": 16,
+      "chapterTitle": "Movimiento ondulatorio",
+      "topic": "Rapidez de onda",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende la rapidez de una onda transversal en una cuerda ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solo de la amplitud de la onda."
+        },
+        {
+          "id": "b",
+          "text": "Solo de la frecuencia elegida por la fuente."
+        },
+        {
+          "id": "c",
+          "text": "De la tensión de la cuerda y de su densidad lineal de masa."
+        },
+        {
+          "id": "d",
+          "text": "De la longitud total de la cuerda, independientemente de la tensión."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La rapidez de onda es v = √(T/μ), donde T es la tensión y μ la masa por unidad de longitud."
+    },
+    {
+      "id": "FIS-078",
+      "chapter": 16,
+      "chapterTitle": "Movimiento ondulatorio",
+      "topic": "Frecuencia y longitud de onda",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Si una onda se propaga en el mismo medio y su frecuencia se duplica, ¿qué sucede con su longitud de onda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se reduce a la mitad, porque la rapidez del medio permanece constante."
+        },
+        {
+          "id": "b",
+          "text": "Se duplica."
+        },
+        {
+          "id": "c",
+          "text": "Permanece igual."
+        },
+        {
+          "id": "d",
+          "text": "Se cuadruplica."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Como v = fλ y v no cambia al mantenerse el mismo medio y las mismas condiciones, al duplicar f se reduce λ a la mitad."
+    },
+    {
+      "id": "FIS-079",
+      "chapter": 16,
+      "chapterTitle": "Movimiento ondulatorio",
+      "topic": "Reflexión y transmisión",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Cuando una onda llega a una frontera entre dos medios, ¿qué puede ocurrir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toda la energía debe reflejarse siempre."
+        },
+        {
+          "id": "b",
+          "text": "La onda desaparece sin interacción."
+        },
+        {
+          "id": "c",
+          "text": "La frecuencia de la fuente cambia obligatoriamente."
+        },
+        {
+          "id": "d",
+          "text": "Parte de la onda puede reflejarse y parte transmitirse, según las propiedades de los medios y la frontera."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "En una frontera general pueden coexistir reflexión y transmisión; la distribución depende de las impedancias y condiciones de contorno."
+    },
+    {
+      "id": "FIS-080",
+      "chapter": 16,
+      "chapterTitle": "Movimiento ondulatorio",
+      "topic": "Energía de onda",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para una onda sinusoidal en una cuerda bajo las mismas condiciones de frecuencia y medio, ¿cómo depende la potencia promedio de la amplitud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es proporcional a la amplitud solamente."
+        },
+        {
+          "id": "b",
+          "text": "Es proporcional al cuadrado de la amplitud."
+        },
+        {
+          "id": "c",
+          "text": "Es inversamente proporcional a la amplitud."
+        },
+        {
+          "id": "d",
+          "text": "No depende de la amplitud."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La potencia promedio transportada por una onda sinusoidal en una cuerda es proporcional a A²."
+    },
+    {
+      "id": "FIS-081",
+      "chapter": 17,
+      "chapterTitle": "Ondas sonoras",
+      "topic": "Naturaleza del sonido",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En el aire, ¿qué tipo de onda es el sonido en condiciones ordinarias?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una onda mecánica longitudinal, formada por variaciones de presión y densidad."
+        },
+        {
+          "id": "b",
+          "text": "Una onda electromagnética transversal."
+        },
+        {
+          "id": "c",
+          "text": "Una onda transversal que requiere vacío."
+        },
+        {
+          "id": "d",
+          "text": "Una onda que transporta aire desde la fuente hasta el oyente."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Las moléculas de aire oscilan aproximadamente paralelas a la dirección de propagación de la onda sonora."
+    },
+    {
+      "id": "FIS-082",
+      "chapter": 17,
+      "chapterTitle": "Ondas sonoras",
+      "topic": "Rapidez del sonido",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende la rapidez de propagación del sonido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Únicamente de la frecuencia emitida por la fuente."
+        },
+        {
+          "id": "b",
+          "text": "Del volumen del objeto que produce el sonido."
+        },
+        {
+          "id": "c",
+          "text": "De las propiedades elásticas e inerciales del medio y, en los gases, también de la temperatura."
+        },
+        {
+          "id": "d",
+          "text": "De la intensidad sonora, sin importar el medio."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La rapidez del sonido está determinada por las propiedades del medio; no la fija la frecuencia de la fuente."
+    },
+    {
+      "id": "FIS-083",
+      "chapter": 17,
+      "chapterTitle": "Ondas sonoras",
+      "topic": "Intensidad sonora",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para una fuente puntual que emite uniformemente en un medio sin absorción, ¿cómo varía la intensidad con la distancia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disminuye inversamente con la distancia."
+        },
+        {
+          "id": "b",
+          "text": "Disminuye inversamente con el cuadrado de la distancia."
+        },
+        {
+          "id": "c",
+          "text": "Aumenta con el cuadrado de la distancia."
+        },
+        {
+          "id": "d",
+          "text": "Permanece constante al alejarse."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La energía se distribuye sobre esferas de área 4πr², por lo que I ∝ 1/r²."
+    },
+    {
+      "id": "FIS-084",
+      "chapter": 17,
+      "chapterTitle": "Ondas sonoras",
+      "topic": "Efecto Doppler",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué describe el efecto Doppler para el sonido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El cambio de amplitud debido exclusivamente a la temperatura."
+        },
+        {
+          "id": "b",
+          "text": "La absorción completa de frecuencias altas por el aire."
+        },
+        {
+          "id": "c",
+          "text": "La variación de la velocidad del sonido por el movimiento del observador."
+        },
+        {
+          "id": "d",
+          "text": "El cambio de frecuencia observada debido al movimiento relativo entre fuente y observador."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El movimiento relativo altera la frecuencia de los frentes de onda que llegan al observador; la rapidez en el medio se mantiene determinada por este."
+    },
+    {
+      "id": "FIS-085",
+      "chapter": 17,
+      "chapterTitle": "Ondas sonoras",
+      "topic": "Tono y frecuencia",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué característica física se asocia principalmente con el tono percibido de un sonido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La amplitud exclusivamente."
+        },
+        {
+          "id": "b",
+          "text": "La duración del sonido."
+        },
+        {
+          "id": "c",
+          "text": "La frecuencia."
+        },
+        {
+          "id": "d",
+          "text": "La distancia a la fuente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La frecuencia se relaciona con la percepción de sonidos graves o agudos; la amplitud se relaciona principalmente con la intensidad percibida."
+    },
+    {
+      "id": "FIS-086",
+      "chapter": 18,
+      "chapterTitle": "Sobreposición y ondas estacionarias",
+      "topic": "Principio de superposición",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué establece el principio de superposición para ondas lineales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perturbación resultante es la suma algebraica de las perturbaciones individuales."
+        },
+        {
+          "id": "b",
+          "text": "Las ondas se destruyen al encontrarse."
+        },
+        {
+          "id": "c",
+          "text": "Las amplitudes siempre se multiplican."
+        },
+        {
+          "id": "d",
+          "text": "La onda de mayor frecuencia elimina a las demás."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "En un medio lineal, cada onda contribuye independientemente y el desplazamiento neto es la suma de los desplazamientos."
+    },
+    {
+      "id": "FIS-087",
+      "chapter": 18,
+      "chapterTitle": "Sobreposición y ondas estacionarias",
+      "topic": "Ondas estacionarias",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cómo se forma una onda estacionaria en una cuerda ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Por una sola onda que se propaga con rapidez variable."
+        },
+        {
+          "id": "b",
+          "text": "Por dos ondas de frecuencias distintas que avanzan en el mismo sentido."
+        },
+        {
+          "id": "c",
+          "text": "Por la reflexión de una onda sin superposición."
+        },
+        {
+          "id": "d",
+          "text": "Por la superposición de dos ondas de igual frecuencia y amplitud que viajan en sentidos opuestos."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La interferencia de ondas opuestas de igual frecuencia y amplitud produce nodos y antinodos fijos."
+    },
+    {
+      "id": "FIS-088",
+      "chapter": 18,
+      "chapterTitle": "Sobreposición y ondas estacionarias",
+      "topic": "Nodos y antinodos",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué caracteriza a un nodo de una onda estacionaria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Es el punto donde la amplitud es máxima."
+        },
+        {
+          "id": "b",
+          "text": "Es un punto que permanece siempre con desplazamiento nulo."
+        },
+        {
+          "id": "c",
+          "text": "Es el punto que viaja con la onda a su rapidez de propagación."
+        },
+        {
+          "id": "d",
+          "text": "Es un punto donde la frecuencia es cero en todo el sistema."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "En los nodos la interferencia es destructiva en todo instante; entre ellos se ubican los antinodos."
+    },
+    {
+      "id": "FIS-089",
+      "chapter": 18,
+      "chapterTitle": "Sobreposición y ondas estacionarias",
+      "topic": "Resonancia en cuerdas",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Para una cuerda fija en ambos extremos, ¿qué longitudes de onda pueden formar modos normales?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aquellas para las que la longitud de la cuerda contiene un número entero de semilongitudes de onda."
+        },
+        {
+          "id": "b",
+          "text": "Cualquier longitud de onda, sin restricciones."
+        },
+        {
+          "id": "c",
+          "text": "Solo longitudes de onda mayores que el doble de la cuerda."
+        },
+        {
+          "id": "d",
+          "text": "Únicamente longitudes de onda iguales a la longitud de la cuerda."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La condición de frontera exige nodos en ambos extremos: L = nλ/2, con n entero positivo."
+    },
+    {
+      "id": "FIS-090",
+      "chapter": 18,
+      "chapterTitle": "Sobreposición y ondas estacionarias",
+      "topic": "Batimientos",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué se percibe cuando se superponen dos tonos de frecuencias cercanas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una frecuencia nueva igual a la suma de las dos, sin variación de amplitud."
+        },
+        {
+          "id": "b",
+          "text": "La cancelación permanente de ambos sonidos."
+        },
+        {
+          "id": "c",
+          "text": "Una variación periódica de la intensidad llamada batimiento."
+        },
+        {
+          "id": "d",
+          "text": "Una onda estacionaria en el aire, necesariamente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La interferencia de frecuencias cercanas produce una envolvente de amplitud que oscila a la frecuencia de batimiento |f1-f2|."
+    },
+    {
+      "id": "FIS-091",
+      "chapter": 19,
+      "chapterTitle": "Temperatura",
+      "topic": "Ley cero",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué afirma la ley cero de la termodinámica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El calor total de un sistema siempre es cero."
+        },
+        {
+          "id": "b",
+          "text": "Si dos sistemas están en equilibrio térmico con un tercero, están en equilibrio térmico entre sí."
+        },
+        {
+          "id": "c",
+          "text": "La temperatura depende de la masa total del objeto."
+        },
+        {
+          "id": "d",
+          "text": "Toda transferencia de calor ocurre a temperatura constante."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La ley cero establece la transitividad del equilibrio térmico y fundamenta la medición de temperatura."
+    },
+    {
+      "id": "FIS-092",
+      "chapter": 19,
+      "chapterTitle": "Temperatura",
+      "topic": "Temperatura y energía",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué representa la temperatura de un gas ideal en equilibrio desde el punto de vista microscópico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La energía cinética total del gas, independientemente de la cantidad de moléculas."
+        },
+        {
+          "id": "b",
+          "text": "La rapidez de cada molécula individual."
+        },
+        {
+          "id": "c",
+          "text": "La energía potencial gravitacional del gas."
+        },
+        {
+          "id": "d",
+          "text": "Es proporcional a la energía cinética traslacional promedio de sus moléculas."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Para un gas ideal, la energía cinética traslacional promedio por molécula es (3/2)kBT."
+    },
+    {
+      "id": "FIS-093",
+      "chapter": 19,
+      "chapterTitle": "Temperatura",
+      "topic": "Escala absoluta",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué la temperatura en kelvin se considera una escala absoluta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque puede tomar valores negativos sin límite."
+        },
+        {
+          "id": "b",
+          "text": "Porque no depende de ningún fenómeno físico reproducible."
+        },
+        {
+          "id": "c",
+          "text": "Porque su cero se define en el cero absoluto, en lugar de fijarse en un fenómeno convencional como la congelación del agua."
+        },
+        {
+          "id": "d",
+          "text": "Porque cada incremento de un kelvin equivale a un cambio distinto de un grado Celsius."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "El cero kelvin es el cero absoluto; los incrementos de kelvin y Celsius tienen el mismo tamaño, pero difieren en el origen."
+    },
+    {
+      "id": "FIS-094",
+      "chapter": 19,
+      "chapterTitle": "Temperatura",
+      "topic": "Expansión térmica",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué ocurre normalmente con las dimensiones de un sólido isotrópico cuando aumenta su temperatura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se expande en todas las direcciones, si no hay restricciones externas importantes."
+        },
+        {
+          "id": "b",
+          "text": "Se contrae siempre porque sus partículas vibran más."
+        },
+        {
+          "id": "c",
+          "text": "Su volumen permanece constante."
+        },
+        {
+          "id": "d",
+          "text": "Solo cambia su masa, no sus dimensiones."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La expansión térmica se debe al cambio de separación promedio entre átomos o moléculas al aumentar la temperatura."
+    },
+    {
+      "id": "FIS-095",
+      "chapter": 19,
+      "chapterTitle": "Temperatura",
+      "topic": "Gas ideal",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué relación entre variables macroscópicas describe la ecuación de estado de un gas ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P/T = nRV."
+        },
+        {
+          "id": "b",
+          "text": "P + V = nRT."
+        },
+        {
+          "id": "c",
+          "text": "P/V = RT/n."
+        },
+        {
+          "id": "d",
+          "text": "PV = nRT."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La ecuación de estado relaciona presión, volumen, cantidad de sustancia y temperatura absoluta."
+    },
+    {
+      "id": "FIS-096",
+      "chapter": 20,
+      "chapterTitle": "Primera ley de la termodinámica",
+      "topic": "Calor y energía interna",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es la diferencia entre calor y energía interna?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El calor es una propiedad almacenada y la energía interna solo existe durante la transferencia."
+        },
+        {
+          "id": "b",
+          "text": "La energía interna es una propiedad del estado del sistema; el calor es energía transferida debido a una diferencia de temperatura."
+        },
+        {
+          "id": "c",
+          "text": "Ambos términos significan exactamente lo mismo."
+        },
+        {
+          "id": "d",
+          "text": "La energía interna solo incluye energía cinética macroscópica."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La energía interna caracteriza el estado microscópico del sistema; el calor describe un mecanismo de transferencia de energía."
+    },
+    {
+      "id": "FIS-097",
+      "chapter": 20,
+      "chapterTitle": "Primera ley de la termodinámica",
+      "topic": "Calor específico",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué indica el calor específico de una sustancia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La energía necesaria por unidad de masa para elevar su temperatura una unidad, sin cambio de fase."
+        },
+        {
+          "id": "b",
+          "text": "La temperatura máxima que puede alcanzar la sustancia."
+        },
+        {
+          "id": "c",
+          "text": "La energía necesaria para fundir cualquier masa de esa sustancia."
+        },
+        {
+          "id": "d",
+          "text": "La rapidez con la que se conduce el calor."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "En un cambio de temperatura sin cambio de fase, Q = mcΔT."
+    },
+    {
+      "id": "FIS-098",
+      "chapter": 20,
+      "chapterTitle": "Primera ley de la termodinámica",
+      "topic": "Calor latente",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Durante un cambio de fase de una sustancia pura a presión constante, ¿qué puede ocurrir con la temperatura mientras se transfiere calor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumenta necesariamente de manera uniforme."
+        },
+        {
+          "id": "b",
+          "text": "Disminuye siempre hasta el cero absoluto."
+        },
+        {
+          "id": "c",
+          "text": "Puede permanecer constante mientras la energía modifica la fase."
+        },
+        {
+          "id": "d",
+          "text": "No se transfiere energía durante el cambio de fase."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "El calor latente se asocia con el cambio de fase; la energía se utiliza para modificar la organización/interacciones moleculares, no la temperatura."
+    },
+    {
+      "id": "FIS-099",
+      "chapter": 20,
+      "chapterTitle": "Primera ley de la termodinámica",
+      "topic": "Primera ley",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué expresa la primera ley de la termodinámica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que el calor siempre fluye de un cuerpo frío a uno caliente."
+        },
+        {
+          "id": "b",
+          "text": "La conservación de la energía aplicada a un sistema termodinámico."
+        },
+        {
+          "id": "c",
+          "text": "Que toda energía interna se transforma en trabajo útil."
+        },
+        {
+          "id": "d",
+          "text": "Que la entropía de cualquier sistema debe disminuir."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La primera ley relaciona el cambio de energía interna con el calor y el trabajo transferidos; la convención de signos depende del texto utilizado."
+    },
+    {
+      "id": "FIS-100",
+      "chapter": 20,
+      "chapterTitle": "Primera ley de la termodinámica",
+      "topic": "Transferencia de calor",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es el mecanismo de transferencia de energía térmica que puede ocurrir a través del vacío?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La conducción."
+        },
+        {
+          "id": "b",
+          "text": "La convección."
+        },
+        {
+          "id": "c",
+          "text": "La difusión molecular en un fluido."
+        },
+        {
+          "id": "d",
+          "text": "La radiación electromagnética."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La radiación no requiere un medio material; conducción y convección sí requieren materia."
+    },
+    {
+      "id": "FIS-101",
+      "chapter": 21,
+      "chapterTitle": "Teoría cinética de los gases",
+      "topic": "Modelo cinético",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "En el modelo de gas ideal, ¿cuál es el origen microscópico de la presión sobre las paredes del recipiente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La atracción gravitacional entre moléculas y paredes exclusivamente."
+        },
+        {
+          "id": "b",
+          "text": "La fricción entre el gas y el vacío interior."
+        },
+        {
+          "id": "c",
+          "text": "Los choques de las moléculas del gas contra las paredes."
+        },
+        {
+          "id": "d",
+          "text": "La energía potencial de las moléculas en el campo eléctrico terrestre."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La transferencia de cantidad de movimiento en los choques moleculares produce una fuerza promedio sobre las paredes."
+    },
+    {
+      "id": "FIS-102",
+      "chapter": 21,
+      "chapterTitle": "Teoría cinética de los gases",
+      "topic": "Rapidez molecular rms",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "A igual temperatura, ¿qué gas ideal tiene mayor rapidez cuadrática media molecular?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El gas cuyas moléculas tienen menor masa molar."
+        },
+        {
+          "id": "b",
+          "text": "El gas cuyas moléculas tienen mayor masa molar."
+        },
+        {
+          "id": "c",
+          "text": "Ambos gases tienen la misma rapidez rms sin importar su masa molar."
+        },
+        {
+          "id": "d",
+          "text": "El gas con mayor volumen de recipiente, necesariamente."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La rapidez rms es proporcional a √(T/M); a igual temperatura, menor masa molar implica mayor rapidez rms."
+    },
+    {
+      "id": "FIS-103",
+      "chapter": 21,
+      "chapterTitle": "Teoría cinética de los gases",
+      "topic": "Temperatura y energía cinética",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "Si la temperatura absoluta de un gas ideal se triplica, ¿cómo cambia la energía cinética traslacional promedio por molécula?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se reduce a un tercio."
+        },
+        {
+          "id": "b",
+          "text": "Se multiplica por nueve."
+        },
+        {
+          "id": "c",
+          "text": "Permanece constante."
+        },
+        {
+          "id": "d",
+          "text": "Se triplica."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "La energía cinética traslacional promedio es (3/2)kBT y es directamente proporcional a la temperatura absoluta."
+    },
+    {
+      "id": "FIS-104",
+      "chapter": 21,
+      "chapterTitle": "Teoría cinética de los gases",
+      "topic": "Equipartición de energía",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué establece el principio de equipartición para los grados de libertad cuadráticos activos de un gas clásico en equilibrio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cada molécula tiene exactamente la misma energía total."
+        },
+        {
+          "id": "b",
+          "text": "Cada grado de libertad cuadrático aporta un promedio de (1/2)kBT por molécula."
+        },
+        {
+          "id": "c",
+          "text": "La energía se concentra siempre en el movimiento de traslación."
+        },
+        {
+          "id": "d",
+          "text": "Cada grado de libertad aporta kBT²."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El teorema de equipartición asigna un promedio de (1/2)kBT a cada término cuadrático de la energía."
+    },
+    {
+      "id": "FIS-105",
+      "chapter": 21,
+      "chapterTitle": "Teoría cinética de los gases",
+      "topic": "Proceso adiabático",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué define a un proceso adiabático?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No hay transferencia de calor entre el sistema y el entorno durante el proceso."
+        },
+        {
+          "id": "b",
+          "text": "La temperatura permanece necesariamente constante."
+        },
+        {
+          "id": "c",
+          "text": "La presión permanece necesariamente constante."
+        },
+        {
+          "id": "d",
+          "text": "El volumen no puede cambiar."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Adiabático significa Q = 0; la energía interna puede cambiar debido al trabajo realizado sobre o por el sistema."
+    },
+    {
+      "id": "FIS-106",
+      "chapter": 22,
+      "chapterTitle": "Máquinas térmicas, entropía y segunda ley de la termodinámica",
+      "topic": "Máquina térmica",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Cuál es la función de una máquina térmica que opera cíclicamente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convertir todo el calor absorbido en trabajo en cada ciclo."
+        },
+        {
+          "id": "b",
+          "text": "Transferir calor espontáneamente desde la fuente fría a la caliente sin aporte de trabajo."
+        },
+        {
+          "id": "c",
+          "text": "Convertir parte del calor absorbido de una fuente caliente en trabajo y rechazar el resto a una fuente fría."
+        },
+        {
+          "id": "d",
+          "text": "Producir energía sin intercambiar calor ni trabajo."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Una máquina térmica cíclica necesita absorber calor, entregar trabajo y rechazar parte del calor a un foco frío."
+    },
+    {
+      "id": "FIS-107",
+      "chapter": 22,
+      "chapterTitle": "Máquinas térmicas, entropía y segunda ley de la termodinámica",
+      "topic": "Segunda ley",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué prohíbe el enunciado de Kelvin-Planck de la segunda ley?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una máquina que convierta parte del calor en trabajo."
+        },
+        {
+          "id": "b",
+          "text": "Una máquina cíclica cuyo único efecto sea absorber calor de una sola fuente y convertirlo íntegramente en trabajo."
+        },
+        {
+          "id": "c",
+          "text": "Un refrigerador que funcione mediante trabajo externo."
+        },
+        {
+          "id": "d",
+          "text": "Una máquina que rechace calor a un foco frío."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "La segunda ley impide una máquina térmica cíclica con conversión completa de calor de una sola fuente en trabajo."
+    },
+    {
+      "id": "FIS-108",
+      "chapter": 22,
+      "chapterTitle": "Máquinas térmicas, entropía y segunda ley de la termodinámica",
+      "topic": "Refrigeradores",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Por qué un refrigerador necesita trabajo externo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque el calor solo puede transferirse por convección."
+        },
+        {
+          "id": "b",
+          "text": "Porque la energía interna del refrigerador debe permanecer siempre en cero."
+        },
+        {
+          "id": "c",
+          "text": "Porque el calor no puede salir del compartimiento frío."
+        },
+        {
+          "id": "d",
+          "text": "Porque transfiere calor desde una región fría hacia otra más caliente, en contra de la dirección espontánea."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "El trabajo del compresor permite bombear calor desde el foco frío al caliente, como exige la segunda ley."
+    },
+    {
+      "id": "FIS-109",
+      "chapter": 22,
+      "chapterTitle": "Máquinas térmicas, entropía y segunda ley de la termodinámica",
+      "topic": "Ciclo de Carnot",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿De qué depende la eficiencia de una máquina de Carnot que opera entre dos temperaturas de reservorios?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la sustancia de trabajo y del tamaño del motor únicamente."
+        },
+        {
+          "id": "b",
+          "text": "De la presión inicial, independientemente de las temperaturas."
+        },
+        {
+          "id": "c",
+          "text": "Solo de las temperaturas absolutas de los reservorios caliente y frío."
+        },
+        {
+          "id": "d",
+          "text": "De la cantidad de combustible consumido por ciclo únicamente."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "La eficiencia de Carnot es η = 1 - Tc/Th, con temperaturas absolutas; es el límite máximo entre esos reservorios."
+    },
+    {
+      "id": "FIS-110",
+      "chapter": 22,
+      "chapterTitle": "Máquinas térmicas, entropía y segunda ley de la termodinámica",
+      "topic": "Entropía",
+      "difficulty": "media",
+      "type": "multiple_choice",
+      "question": "¿Qué expresa la segunda ley sobre la entropía total de un sistema aislado?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No disminuye: permanece constante en procesos reversibles y aumenta en procesos irreversibles."
+        },
+        {
+          "id": "b",
+          "text": "Disminuye en todo proceso espontáneo."
+        },
+        {
+          "id": "c",
+          "text": "Permanece siempre constante, incluso en procesos irreversibles."
+        },
+        {
+          "id": "d",
+          "text": "Aumenta únicamente cuando el sistema recibe calor."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La entropía total de un sistema aislado nunca disminuye; la igualdad corresponde al límite reversible y el aumento a procesos irreversibles."
+    }
+  ]
+}

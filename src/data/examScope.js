@@ -33,9 +33,9 @@ export const EXAM_BLOCKS = [
         concepts: [
           { id: 'contact-forces', title: 'Fuerza de contacto' },
           { id: 'inertial-noninertial-frames', title: 'Sistemas inerciales y no inerciales' },
-          { id: 'newton-first-law', title: 'Primera ley de Newton' },
-          { id: 'newton-second-law', title: 'Segunda ley de Newton' },
-          { id: 'newton-third-law', title: 'Tercera ley de Newton' },
+          { id: 'newton-first', title: 'Primera ley de Newton' },
+          { id: 'newton-second', title: 'Segunda ley de Newton' },
+          { id: 'newton-third', title: 'Tercera ley de Newton' },
           { id: 'weight-and-mass', title: 'Peso y masa' },
         ],
       },
