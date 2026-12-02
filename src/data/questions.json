@@ -4387,7 +4387,7 @@
       "topicId": "angular-momentum-theorem",
       "topicIds": [
         "angular-momentum-theorem",
-        "moment-of-inertia"
+        "rotational-motion"
       ],
       "conceptIds": [
         "rotational-dynamics-rigid-body"
@@ -4425,12 +4425,11 @@
         "verification": "textbook",
         "related": [
           {
-            "topicId": "moment-of-inertia",
-            "bookPage": 279,
+            "topicId": "rotational-motion",
+            "bookPage": 275,
             "bookPages": [
-              278,
-              279,
-              285
+              275,
+              276
             ]
           }
         ]

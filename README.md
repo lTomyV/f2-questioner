@@ -1,69 +1,90 @@
-# Física I · Banco de preguntas
+# Física I · Práctica por programa de examen
 
-Aplicación de práctica teórica construida con React, Vite y Tailwind CSS. Incluye el banco de preguntas JSON en `src/data/questions.json`.
+Aplicación web para practicar Física I (Serway & Jewett, 7a ed.) con un banco alineado al programa oficial del examen. Permite filtrar por unidad, tema y dificultad, practicar errores, y guardar progreso localmente.
 
 ## Requisitos
 
-- Node.js 20.19+ (o una versión compatible más reciente).
+- Node.js 20.19+ (o compatible).
 - npm.
 
-## Ejecutar localmente
+## Comandos
 
 ```bash
 npm install
-npm run dev
+npm run dev       # servidor de desarrollo
+npm run test      # pruebas (node --test)
+npm run validate  # valida src/data/questions.json
+npm run coverage  # genera reporte de cobertura en consola
+npm run build     # ejecuta validate y luego vite build
+npm run preview   # previsualiza dist/
 ```
 
-Vite mostrará la URL local en la terminal.
+`npm run build` falla si la validación del banco falla. La salida de producción queda en `dist/`.
 
-## Generar build de producción
+## Estructura
 
-```bash
-npm run build
-npm run preview
+```text
+src/
+  components/        # UI de presentación
+  data/
+    examScope.js     # fuente de verdad: unidades, temas, páginas, conceptos
+    questions.json   # banco activo (schema v2)
+    questions.archive.json  # archivo histórico, no importado por React
+  hooks/
+    useQuizEngine.js # orquestación de estado
+  lib/
+    questions.js     # filtros, claves de sesión, colas
+    progress.js      # progreso, historial, errores
+    storage.js       # localStorage seguro
+    validation.js    # validación del banco
+scripts/
+  validate-questions.mjs
+  coverage-report.mjs
+tests/               # pruebas con node --test
 ```
 
-La salida de producción queda en `dist/`.
+## Alcance del banco
 
-## Publicar en Vercel
+- 5 unidades / bloques del programa oficial.
+- 16 temas con páginas impresas del libro.
+- 102 preguntas activas: 90 propias por tema + 12 integradoras.
+- 4 opciones por pregunta y una sola correcta.
+- Las páginas guardadas son páginas impresas; nunca páginas del visor PDF.
 
-1. Subí esta carpeta a un repositorio de GitHub.
-2. En Vercel, elegí **Add New → Project** e importá el repositorio.
-3. Vercel detecta Vite automáticamente. Verificá estos valores si necesitás configurarlos:
-   - Framework Preset: **Vite**
-   - Build Command: `npm run build`
-   - Output Directory: `dist`
-4. Hacé clic en **Deploy**.
+`examScope.js` es la fuente de verdad del temario. No se deben agregar temas, unidades o páginas fuera del programa.
 
-También podés desplegar desde la terminal con la CLI de Vercel.
+## Filtros y modos
 
-## Cómo funciona el progreso
+- **Aleatorio**: mezcla preguntas del filtro actual.
+- **Unidad / tema**: práctica enfocada por selección.
+- **Errores**: repasa preguntas cuyo último resultado fue incorrecto dentro del filtro actual.
 
-- Al mostrar una pregunta, su `id` se agrega a `seenQuestionIds` en `localStorage`.
-- La próxima pregunta se elige aleatoriamente entre las que todavía no fueron vistas.
-- La pregunta actual, la opción seleccionada y el resultado también se guardan. Al recargar, se retoma esa pregunta.
-- Al terminar las 110 preguntas, se muestra el resumen.
-- **Reiniciar** borra el progreso local y comienza una nueva ronda.
+Filtros disponibles: unidades, temas dependientes, dificultad (`Todas`, `Fácil`, `Media`, `Difícil`). Las preguntas integradoras aparecen cuando su tema principal o relacionado está dentro del filtro, sin duplicarse en la misma ronda.
 
-La clave de almacenamiento es `serway-fisica-quiz-progress-v1`.
+## Persistencia
 
-## Cambiar o ampliar preguntas
+- Clave: `serway-fisica-quiz-progress-v2`.
+- Se guarda configuración, sesiones por filtro, respuestas, historial e intentos.
+- No se migra la clave v1 antigua.
+- Si `localStorage` está corrupto, bloqueado o lleno, la app muestra un aviso y sigue funcionando en memoria.
 
-Reemplazá `src/data/questions.json` respetando esta estructura:
+## Esquema de preguntas (`questions.json`)
 
 ```json
 {
-  "metadata": {},
-  "chapters": [],
+  "schemaVersion": 2,
+  "metadata": {
+    "questionCount": 102
+  },
   "questions": [
     {
-      "id": "FIS-001",
-      "chapter": 1,
-      "chapterTitle": "Física y medición",
-      "topic": "Análisis dimensional",
+      "id": "FIS-111",
+      "unitId": "unit-1",
+      "topicId": "force-and-mass",
+      "topicIds": ["force-and-mass"],
+      "conceptIds": ["newton-second"],
       "difficulty": "media",
-      "type": "multiple_choice",
-      "question": "Enunciado de la pregunta",
+      "question": "Enunciado",
       "options": [
         { "id": "a", "text": "Opción A" },
         { "id": "b", "text": "Opción B" },
@@ -71,10 +92,34 @@ Reemplazá `src/data/questions.json` respetando esta estructura:
         { "id": "d", "text": "Opción D" }
       ],
       "correctOptionId": "a",
-      "explanation": "Explicación de la respuesta correcta."
+      "explanation": "Explicación breve.",
+      "source": {
+        "bookPage": 105,
+        "bookPages": [105],
+        "verification": "textbook",
+        "related": []
+      }
     }
   ]
 }
 ```
 
-Cada pregunta debe tener un `id` único y un `correctOptionId` que coincida con el `id` de una de sus opciones.
+### Reglas al agregar preguntas
+
+- ID único. Los IDs originales activos se conservan; los nuevos continúan desde `FIS-111`.
+- `topicId` debe pertenecer a `unitId`; `topicIds` incluye el tema principal.
+- `bookPage` y páginas relacionadas deben caer dentro del rango impreso del tema en `examScope.js`.
+- `conceptIds` deben existir en el tema.
+- Dificultad: `facil`, `media` o `dificil`.
+- Las integradoras usan `topicIds` de más de un tema y deben declarar `source.related` para temas secundarios.
+- Ejecutá `npm run validate` antes de dar por válida una modificación.
+
+## Fuentes y archivos locales
+
+- Los PDF/DOCX fuente pueden existir localmente en `src/data/`, pero están ignorados por git y **no deben importarse desde React ni incluirse en el bundle**.
+- `questions.archive.json` es histórico y tampoco se importa desde React.
+- Para consultar el libro: página PDF = página impresa + 28. El solucionario se indexa por capítulo/ejercicio, no por ese desplazamiento.
+
+## Cobertura
+
+Ver `COVERAGE.md` y ejecutar `npm run coverage` para regenerar el reporte.
